@@ -1,4 +1,4 @@
 * Youtube
 * Educational websites
 * people with technical knowledge
-* Infotainment channels
+* http://hacklabterni.org/projects/insettorobot/wiki channels
