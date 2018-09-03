@@ -8,4 +8,4 @@ Sensors	  350 Rs/-
 Wood products                                                                                                         400 Rs/-
 Metal products(robot arms, metal strainer for wings, dc dynamo, etc….)     1600 Rs/- 
  electric device(wireless mother board)                                                                800 Rs/-
-material too look good                                                                                             500 Rs/- 
+material to look good                                                                                             500 Rs/- 
