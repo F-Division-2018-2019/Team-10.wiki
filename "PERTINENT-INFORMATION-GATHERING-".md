@@ -1,8 +1,8 @@
-Case study:
-1)Need statement: "Bug Bot"
-2)Designers: Manasa Hiremath, Sayeed Aaqueeb Gaddi, Manisha Toshikhani, Basavaprabhu Demannavar
-3)Client: Raghu Adi sir
-4)Users: People of all ages
+# Case study:
+* Need statement: "Bug Bot"
+* Designers: Manasa Hiremath, Sayeed Aaqueeb Gaddi, Manisha Toshikhani, Basavaprabhu Demannavar
+* Client: Raghu Adi sir
+* Users: People of all ages
 
 # **NEED STATEMENT**
            " Newly launched insect museum is willing to make bug bots through which they can show audience the basic features of various insects "
