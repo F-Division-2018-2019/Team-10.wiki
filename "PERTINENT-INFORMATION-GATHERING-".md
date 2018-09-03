@@ -7,7 +7,7 @@
 # **NEED STATEMENT**
            " Newly launched insect museum is willing to make bug bots through which they can show audience the basic features of various insects "
 
-# Introduction:
+#** Introduction:**
  
 
 
@@ -27,6 +27,49 @@
 |6|Do you want the bug bot to run on rechargeable batteries?|constraints|
 |1|How many functions do you want the bug bot to perform?|functions|
 |2|Do you the the bug bot to be installed with sensors so as to detect objects?|functions|
+
+# **List of design objectives:**
+* Bug bot must be user friendly(easy to use).
+* Bug bot should be wireless.
+* Bug bot is used in museum.
+* Bug bot must be affordable.
+* It should be rigid.
+ 
+  Prioritize the identified design objectives
+Priority among various objectives is set through a technique called Pair wise comparison chart 
+
+ |Goals|User friendly|Affordable|Rigid|Wireless|score|
+ |-----|-------------|----------|-----|--------|-----|
+ |User friendly|----|0|1|1|2|
+ |Affordable|0|----|0|1|1|
+ |Rigid|0|1|----|1|2|
+ |Wireless|0|0|0|----|0 |
+  
+  # Problem definition  based on clients interaction
+                
+  "Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid."
+
+# List of constraints
+* Bug bot model should not cost more than 4000/RS.
+* It should not weigh more than 2.5kgs.
+* The dimensions of the model should be 15cm*8cm.
+* The duration of the bug bot should be 3 hours.
+  
+# Revised problem definition
+   "Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid.It should not cost more than 4000/Rs.The dimensions of the bug bot should be 15cm*8cm and not weighing more than 2.5kgs.The duration of the bug bot should be 3hrs.
+
+# list of functions
+* The bug bot should be installed with sensors through which it can detect objects.
+* The bug bot should move around,flatten it's wings and should communicate with the device.
+
+
+## PROBLEM DEFINITION 
+
+
+
+ 
+
+
 
 
 
