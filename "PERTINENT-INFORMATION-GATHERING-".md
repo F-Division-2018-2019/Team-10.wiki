@@ -7,18 +7,11 @@
 # **NEED STATEMENT**
            " Newly launched insect museum is willing to make bug bots through which they can show audience the basic features of various insects "
 
-#** Introduction:**
- 
-
-
-
-
 |Sl.No|Questions for client|  |
 |-----|--------------------|-----------------------------------|
 |1|For What purpose this model serve as?|Objective|
 |2|Do you want the inscet to be fully automatic or wireless?|Objective|
 |3|Who are the users of this model?|Objective|
-|4|                                       | |
 |1|What are the dimensions of the model|Constraints|
 |2|What's the maximum weight of the model?|Constraints|
 |3|What is your budget for this bug bot?|Constraints|
@@ -58,7 +51,7 @@ Priority among various objectives is set through a technique called Pair wise co
 # Revised problem definition
    "Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid.It should not cost more than 4000/Rs.The dimensions of the bug bot should be 15cm*8cm and not weighing more than 2.5kgs.The duration of the bug bot should be 3hrs.
 
-# list of functions
+# List of functions
 * The bug bot should be installed with sensors through which it can detect objects.
 * The bug bot should move around,flatten it's wings and should communicate with the device.
 
