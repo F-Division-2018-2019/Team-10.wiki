@@ -22,7 +22,12 @@ A mobile vibrator can be used to build a bug bot through which it can move aroun
                fig (3.2)[2] model made using waste tooth brush
 # 3)using waste bottle  cans
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc)
-                fig  (3.3)[3] model made using bottle can
+                fig  (3.3)[3] model made using bottle cans
+# 4)using dead cockroach 
+![](https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg)
+                fig (3.4)[4] model made using dead cockroach
+# 5)using nano chips
+![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
 # COMPONENTS USED IN BUG-BOT
 
 ## 1. Motherboard
