@@ -53,3 +53,12 @@ Arduino is an open source computer hardware and software company, project, and u
 ![](https://tse1.mm.bing.net/th?id=OIP.wv5Zak8b_r68BVNP6TXk9gHaF5&pid=15.1&P=0&w=207&h=166)
 
                         figure 1.7[7]
+ # Batteries
+An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. 
+# lithum ion  battery
+A lithium-ion battery or Li-ion battery is a type of rechargeable battery in which lithium ions move from the negative electrode to the positive electrode during discharge and back when charging.
+1 x Wire Coat Hanger (for the legs)
+3 x No.4 10mm Self Tapping Screws
+50mm Double Sided Foam Tape
+200mm Thin Wire (to attach the legs to the servo horns)
+Various Connectors
