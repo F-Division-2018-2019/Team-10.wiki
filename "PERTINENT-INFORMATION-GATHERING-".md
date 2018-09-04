@@ -49,3 +49,7 @@ Voltage sources in a circuit may have fluctuations resulting in not providing fi
                          figure 1.6[6] 
 # ARDUINO NANO
 Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits. 
+
+![](https://tse1.mm.bing.net/th?id=OIP.wv5Zak8b_r68BVNP6TXk9gHaF5&pid=15.1&P=0&w=207&h=166)
+
+                        figure 1.7[7]
