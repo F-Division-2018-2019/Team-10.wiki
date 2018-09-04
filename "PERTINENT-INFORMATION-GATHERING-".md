@@ -96,12 +96,6 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 (f) It has retinule forming rhabdome and optic nerve.[10]
 # wings
 They have very muscular and hard (thin&thick)wings
-
-1 x Wire Coat Hanger (for the legs)
-3 x No.4 10mm Self Tapping Screws
-50mm Double Sided Foam Tape
-200mm Thin Wire (to attach the legs to the servo horns)
-Various Connectors
 # COST
 components|price(in INR)
 ----------|-------------
