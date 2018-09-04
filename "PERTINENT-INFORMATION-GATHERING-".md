@@ -31,5 +31,10 @@ A light-emitting diode is a two-lead semiconductor light source. It is a p–n j
         figure 1.3[3]
 # RESISTOR
 Resistor is a part of circuit which opposes flow of current
+
 ![](https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161)
-      figure1.4[4]
+               
+                                figure1.4[4]
+# Photo sensors
+
+A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused
