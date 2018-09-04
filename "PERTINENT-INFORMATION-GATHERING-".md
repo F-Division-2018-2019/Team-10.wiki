@@ -24,3 +24,5 @@ An Electric DC motor is a machine which converts electric energy into mechanical
 A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
         figure 1.3[3]
+# RESISTOR
+Resister is a part of circuit which opposes flow of current
