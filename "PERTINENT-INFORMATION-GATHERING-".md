@@ -7,11 +7,19 @@ In the current world of technology,robotics is playing a vital role in redefinin
 
 
 # DIRECT SOLUTIONS FOR THE NEED STATEMENT
-1.using alive cockroaches for demonstration.
 
-2.using a static model and describe its behaviour verbally or through digital means.
+EXISTING SOLUTIONS
 
-3.expensive models.
+# 1)USING A MOBILE VIBRATOR
+![](https://cdn.instructables.com/FWW/FW76/IZYGHYKB/FWWFW76IZYGHYKB.LARGE.jpg)
+
+A mobile vibrator can be used to build a bug bot through which it can move around in a vibratory motion.It is made up of simple switch,button cells and wires. 
+
+
+# 2)using tooth brush
+![](https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg)
+# 3)using waste bottle cans
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc)
 
 # COMPONENTS USED IN BUG-BOT
 
