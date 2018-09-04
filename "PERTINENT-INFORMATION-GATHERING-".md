@@ -25,4 +25,6 @@ A light-emitting diode is a two-lead semiconductor light source. It is a p–n j
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
         figure 1.3[3]
 # RESISTOR
-Resister is a part of circuit which opposes flow of current
+Resistor is a part of circuit which opposes flow of current
+![](https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161)
+      figure1.4[4]
