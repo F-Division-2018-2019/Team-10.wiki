@@ -93,3 +93,4 @@ Accessories for aesthetic appearance||500
 200mm Thin Wire (to attach the legs to the servo horns)|40
 Various Connectors|100
  
+# REFERENCES
