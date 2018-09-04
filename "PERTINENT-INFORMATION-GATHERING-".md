@@ -81,7 +81,20 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 ![](https://tse3.mm.bing.net/th?id=OIP.hdsZh7H7lir7fR2bUXzamQHaHa&pid=15.1&P=0&w=300&h=300)
 
                figure 1.9[9]
+# Antennae
+1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
 
+2.Zoology. one of the jointed, movable, sensory appendages occurring in pairs on the heads of insects and most other arthropods
+
+# Eyes
+(a) Compound eyes of cockroach are large, black, kidney-shaped structure. .
+(b) It is situated dorsolaterally on the head.
+© Eye consists of about 2000 similar hexagonal units called ommatidium, each capable of forming an image.
+(d) The eyes are covered externally with a transparent cuticle called the cornea. .
+(e) Each ommatidium is composed of corneal lens, distal pigment cells around the pigment cone.
+(f) It has retinule forming rhabdome and optic nerve.
+# wings
+They have very muscular and hard (thin&thick)wings
 1 x Wire Coat Hanger (for the legs)
 3 x No.4 10mm Self Tapping Screws
 50mm Double Sided Foam Tape
@@ -125,13 +138,18 @@ Sl.no|Components or parts used|mechanism identified|links
 |3|Technical professionals|
 |4|Infotainment channels(NatGeo,discovery)|
 
+
 # REFERENCES
 [1];1.Miller, Paul (2006-07-08). "Apple sneaks new logic board into whining MacBook Pros". Engadget. Archived from the original on 2013-10-04. Retrieved 2013-10-02.
 figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
 [2];WIKIPEDIA
+
 [3] [4];WIKIPEDIA
+
 [5];Electronicsforu.com
-[6];[7];[8];wikipedia
+
+[6];[7];[8];Wikipedia
+
 figure 1.4[4]: https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161 
 
 figure 1.5[5]:https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161 
