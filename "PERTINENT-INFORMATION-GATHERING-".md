@@ -1,4 +1,9 @@
                 
+# INTRODUCTION
+
+
+In the current world of technology,robotics is playing a vital role in redefining our life.Robotics is an interdisciplinary branch of engineering and science that includes mechanical engineering,electronics engineering, computer science engineering and others.Robotics has helped us to recreate a replica of existing life systems and study them a better way.Bug bot is a robo miniature of insects like cockroach,bees,mosquitoes, etc that helps to understand the characteristics of the bot.
+
 
 
 # DIRECT SOLUTIONS FOR THE NEED STATEMENT
