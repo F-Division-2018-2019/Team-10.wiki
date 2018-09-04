@@ -15,3 +15,5 @@
 ![](https://cdn.arstechnica.net/wp-content/uploads/2016/01/core-i7-skylake-6700k-in-motherboard-640x427.jpg)
                                                  
          figure 1.1
+# DC MOTOR
+An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force[3].
