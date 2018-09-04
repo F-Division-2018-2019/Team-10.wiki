@@ -57,6 +57,10 @@ Arduino is an open source computer hardware and software company, project, and u
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. 
 # lithum ion  battery
 A lithium-ion battery or Li-ion battery is a type of rechargeable battery in which lithium ions move from the negative electrode to the positive electrode during discharge and back when charging.
+
+![](https://tse3.mm.bing.net/th?id=OIP.dxkHS4tD2E10B6U5LEMEiQHaHa&pid=15.1&P=0&w=300&h=300)
+
+               figure 1.8[8]
 1 x Wire Coat Hanger (for the legs)
 3 x No.4 10mm Self Tapping Screws
 50mm Double Sided Foam Tape
