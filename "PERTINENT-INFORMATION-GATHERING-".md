@@ -112,11 +112,19 @@ Various Connectors|100
 # REFERENCES
 [3];WIKI
 figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
+
 figure 1.4[4]: https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161 
+
 figure 1.5[5]:https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161 
+
 figure 1.8[8]:https://tse3.mm.bing.net/th?id=OIP.dxkHS4tD2E10B6U5LEMEiQHaHa&pid=15.1&P=0&w=300&h=300 
+
 figure 3.1[1]:https://cdn.instructables.com/FWW/FW76/IZYGHYKB/FWWFW76IZYGHYKB.LARGE.jpg
+
 figure 3.2[2]:https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg
+
 figure 3.3[3]:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc
+
 figure 3.4[4]https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg
+
 figure 3.5[5]https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg
