@@ -22,18 +22,19 @@ Motherboard specifically refers to a PCB with expansion capability and as the na
  An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force[3].
 
 # The following table describes the role of the blocks that represent the system component[4]
-Block	Description
-Solver Configuration	Defines solver settings that apply to all physical modeling blocks.
-DC Voltage Source	Generates a DC signal.
-Controlled PWM Voltage	Generates the signal that approximates a pulse-width modulated motor input signal.
-H-Bridge	Drives the DC motor.
-Current Sensor	Converts the electrical current that drives the motor into a physical signal proportional to the current.
-Ideal Rotational Motion Sensor	Converts the rotational motion of the motor into a physical signal proportional to the motion.
-DC Motor	Converts input electrical signal into mechanical motion.
-PS-Simulink Converter	Converts the input physical signal to a Simulink® signal.
-Scope	Displays motor current and rotational motion.
-Electrical Reference	Provides the electrical ground.
-Mechanical Rotational Reference	Provides the mechanical ground.
+Block|	Description
+-----|-------------
+Solver Configuration|	Defines solver settings that apply to all physical modeling blocks.
+DC Voltage Source|	Generates a DC signal.
+Controlled PWM Voltage|	Generates the signal that approximates a pulse-width modulated motor input signal.
+H-Bridge|	Drives the DC motor.
+Current Sensor|	Converts the electrical current that drives the motor into a physical signal proportional to the current.
+Ideal Rotational Motion Sensor|	Converts the rotational motion of the motor into a physical signal proportional to the motion.
+DC Motor|	Converts input electrical signal into mechanical motion.
+PS-Simulink Converter|	Converts the input physical signal to a Simulink® signal.
+Scope|	Displays motor current and rotational motion.
+Electrical Reference|	Provides the electrical ground.
+Mechanical Rotational| Reference Provides the mechanical ground.
 
 
 
