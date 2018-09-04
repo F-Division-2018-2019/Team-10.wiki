@@ -18,15 +18,14 @@
 |1|How many functions do you want the bug bot to perform?|function|
 |2|Do you the the bug bot to be installed with sensors so as to detect objects?|functions|
 
-# **List of design objectives:**
+# **List of design objectives :**
 * Bug bot must be user friendly(easy to use).
 * Bug bot should be wireless.
 * Bug bot is used in museum.
 * Bug bot must be affordable.
 * It should be rigid.
  
-  Prioritize the identified design objectives
-Priority among various objectives is set through a technique called Pair wise comparison chart 
+  Pair wise comparison chart 
 
  |Goals|User friendly|Affordable|Rigid|Wireless|score|
  |-----|-------------|----------|-----|--------|-----|
@@ -35,7 +34,7 @@ Priority among various objectives is set through a technique called Pair wise co
  |Rigid|0|1|----|1|2|
  |Wireless|0|0|0|----|0 |
   
-  # Problem definition  based on clients interaction
+  # Problem definition  based on clients interaction(version1.1)
                 
   "Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid."
 
@@ -45,7 +44,7 @@ Priority among various objectives is set through a technique called Pair wise co
 * The dimensions of the model should be 15cm*8cm.
 * The duration of the bug bot should be 3 hours.
   
-# Revised problem definition
+# Revised problem definition(version 1.2)
    "Design a bug bot which is easy to use and carry.It should be wireless,affordable and rigid.It should not cost more than 4000/Rs.The dimensions of the bug bot should be 15cm*8cm and not weighing more than 2.5kgs.The duration of the bug bot should be 3hrs.
 
 # List of functions
@@ -53,7 +52,7 @@ Priority among various objectives is set through a technique called Pair wise co
 * The bug bot should move around,flatten it's wings and should communicate with the device.
 
 
-#  PROBLEM DEFINITION
+#  PROBLEM DEFINITION (version 1.3)
 Newly launched insect museum is willing to make an aesthetically pleasing remote controlled bug bot through which they can show the audience basic features of insect like locomotion, colour, compound eyes, wings ,flexible antennae and their capability of sensing object and light. The bug model should run for 3 hours. It should be user friendly and mostly used by people of all age group. The dimensions of bug should be 15cm*8cm. The approximate weight of bug should be 2.5kg. The model should be rigid with the facility of both recharging batteries and dry cells. The bot should be affordable and should not cross a budget of Rs.4000/-.
 
 
