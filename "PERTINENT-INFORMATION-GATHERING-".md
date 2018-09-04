@@ -44,3 +44,6 @@ A photoelectric sensor, or photo eye, is an equipment used to discover the dista
 figure 1.5[5]
 # VOLTAGE REGULATOR
 Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
+
+![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
+                         figure 1.6[6]
