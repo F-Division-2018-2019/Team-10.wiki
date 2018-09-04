@@ -117,6 +117,14 @@ Sl.no|Components or parts used|mechanism identified|links
 2|sensors|detects the light and causes movement accordingly|https://youtu.be/77-WYOCLME8|
 3|motherboard and programs|bug-bot can be controlled through computer application|https://youtu.be/nss6FjgsOYw|
 
+# SOURCES OF INFORMATION
+|Sl.No|Source of information|
+|-----|----------------------|
+|1|Youtube|
+|2|Educational websites(instructables.com,mechantronics.com,wikipedia)|
+|3|Technical professionals|
+|4|Infotainment channels(NatGeo,discovery)|
+
 # REFERENCES
 [1];1.Miller, Paul (2006-07-08). "Apple sneaks new logic board into whining MacBook Pros". Engadget. Archived from the original on 2013-10-04. Retrieved 2013-10-02.
 figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
