@@ -46,11 +46,11 @@ https://4.bp.blogspot.com/-JGGYnzhazBs/VKYw5lsGlfI/AAAAAAAABCI/ebTZr0yJnhc/s1600
 2.https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwij2qvVip_dAhVEq48KHU76CHEQjRx6BAgBEAU&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A3V_DC_Motor_Connected_to_an_Arduino_Uno_and_Motor_Shield.jpg&psig=AOvVaw2cglLgWwthaSCVDgE5nBWa&ust=1536072638679440
 3.https://1.bp.blogspot.com/-LT0rCG6vE-4/W0be9XrMtoI/AAAAAAAACfM/zMjqaLEZ0dwIgcNHLGRV57JQGoPfFW-7wCLcBGAs/s1600/Dc%2Bmachine%2Bgenerator%2Band%2Bmotor%2Bconstruction.PNG
 # PARTS OF DC MOTOR
-Armature
+# Armature
 A D.C. motor consists of a rectangular coil made of insulated copper wire wound on a soft iron core. This coil wound on the soft iron core forms the armature. The coil is mounted on an axle and is placed between the cylindrical concave poles of a magnet.
-Commutator
+# Commutator
 A commutator is used to reverse the direction of flow of current. Commutator is a copper ring split into two parts C1 and C2. The split rings are insulated form each other and mounted on the axle of the motor. The two ends of the coil are soldered to these rings. They rotate along with the coil. Commutator rings are connected to a battery. The wires from the battery are not connected to the rings but to the brushes which are in contact with the rings.
-Brushes
+# Brushes
 Two small strips of carbon, known as brushes press slightly against the two split rings, and the split rings rotate between the brushes.
 The carbon brushes are connected to a D.C. source.
 
