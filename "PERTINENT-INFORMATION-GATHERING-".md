@@ -28,6 +28,7 @@ A mobile vibrator can be used to build a bug bot through which it can move aroun
                 fig (3.4)[4] model made using dead cockroach
 # 5)using nano chips
 ![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
+                fig (3.5)[5] model made using chips and circuits
 # COMPONENTS USED IN BUG-BOT
 
 ## 1. Motherboard
@@ -117,3 +118,5 @@ figure 1.8[8]:https://tse3.mm.bing.net/th?id=OIP.dxkHS4tD2E10B6U5LEMEiQHaHa&pid=
 figure 3.1[1]:https://cdn.instructables.com/FWW/FW76/IZYGHYKB/FWWFW76IZYGHYKB.LARGE.jpg
 figure 3.2[2]:https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg
 figure 3.3[3]:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc
+figure 3.4[4]https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg
+figure 3.5[5]https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg
