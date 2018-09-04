@@ -109,6 +109,14 @@ Accessories for aesthetic appearance||500
 200mm Thin Wire (to attach the legs to the servo horns)|40
 Various Connectors|100
  
+# information collected by various resources
+
+Sl.no|Components or parts used|mechanism identified|links
+------|------------------------|--------------------|-------|
+1|vibration motor|causes movement of the bug model|https://youtu.be/CmkGUc8kOX4|
+2|sensors|detects the light and causes movement accordingly|https://youtu.be/77-WYOCLME8|
+3|motherboard and programs|bug-bot can be controlled through computer application|https://youtu.be/nss6FjgsOYw|
+
 # REFERENCES
 [3];WIKI
 figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
