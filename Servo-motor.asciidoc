@@ -7,6 +7,7 @@ These motors are classified into different types based on their application like
  
  
 DC Servo Motor
+
 Generally, this motor has a separate DC source in the winding and the armature winding field. The control can be archived either by controlling the armature current or field current. Field control comprises some benefits over armature control. Similarly, armature control comprises some benefits over field control. Based on the uses the control should be functional to the DC servo motor. This motor offers very precise and also quickly react to start or stop commands due to the low armature inductive reactance. These motors are used in related equipment’s and computerized mathematically controlled machines.
 
 
