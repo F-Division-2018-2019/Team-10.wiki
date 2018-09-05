@@ -19,3 +19,8 @@ Positional Rotation Servo Motor
 
 
 This is a most common type of motor and the o/p of the shaft rotates in about 180o. It comprises physical stops situated in the gear device to stop revolving outside limits to protect the rotation sensor. These common servomotors include in radio controlled cars, radio controlled water, toys, aircraft, robots, and many other applications.
+
+Continuous Rotation Servo Motor
+
+
+This motor is quite correlated to the common positional rotation servo motor, but it can move in any direction indefinitely. As per the speed & direction of rotation, the control signal rather than set the static position of the servo is assumed.The range of potential commands causes the motor to rotate clockwise or anticlockwise as chosen, at varying speed, depending on the command signal. This kind of motor is used in a radar dish and it can be used as a drive motor on a mobile robot.
