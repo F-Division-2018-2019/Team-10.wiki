@@ -81,7 +81,9 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 
 ![](https://tse3.mm.bing.net/th?id=OIP.hdsZh7H7lir7fR2bUXzamQHaHa&pid=15.1&P=0&w=300&h=300)
 
-               figure 1.9[9]
+# Ultra sonic sensor 
+An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. [1].Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[8]     figure 1.9[9]
+
 # Antennae
 1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
 
@@ -145,6 +147,7 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 [5];Electronicsforu.com
 
 [6];[7];[8];Wikipedia
+[8];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm 
 
 [9];zoogoly studies.com
 
