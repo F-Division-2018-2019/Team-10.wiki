@@ -71,18 +71,18 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
 
 figure 1.5[5]
 ## VOLTAGE REGULATOR
-Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[5]
+### Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[5]
 
 ![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
                          figure 1.6[6] 
 ##  ARDUINO NANO
-Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.[6] 
+### Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.[6] 
 
 ![](https://tse1.mm.bing.net/th?id=OIP.wv5Zak8b_r68BVNP6TXk9gHaF5&pid=15.1&P=0&w=207&h=166)
 
                         figure 1.7[7]
  # Batteries
-An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars.[7] 
+### An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars.[7] 
 ##  lithium ion  battery
 A lithium-ion battery or Li-ion battery is a type of rechargeable battery in which lithium ions move from the negative electrode to the positive electrode during discharge and back when charging.
 
@@ -202,87 +202,75 @@ When the IR transmitter emits radiation, it reaches the object and some of the r
 
 ##  Speed control methods of the various speed control motors
 
-The output control method of a speed control circuit can be divided roughly into two groups: phase control and inverter control, which make up the product groups
+### The output control method of a speed control circuit can be divided roughly into two groups: phase control and inverter control, which make up the product groups
 
 ## Classification of Speed Control Motors
 
-Construction of Motor
+### Construction of Motor
 
 ### The construction of the single phase and three-phase induction motors includes a stator where the primary winding is wound and a basket-shaped, solid aluminum die cast rotor. The rotor is low-cost because the structure is simple and does not use a magnet.
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/classification-speed-control-motors.jpg)
-# AC Speed Control Motor System
+## AC Speed Control Motor System
 
-When the speed of this motor is to be controlled, a tacho-generator is used to detect the speed and is attached to the motor . The tacho-generator is made of a magnet connected directly to the motor shaft and a stator coil that detects the magnetic poles, and generates an AC voltage at 12 cycles per revolution. Since this voltage and frequency increase with a rise of the rotational speed, the rotational speed of the motor is controlled based on this signal.
+### When the speed of this motor is to be controlled, a tacho-generator is used to detect the speed and is attached to the motor . The tacho-generator is made of a magnet connected directly to the motor shaft and a stator coil that detects the magnetic poles, and generates an AC voltage at 12 cycles per revolution. Since this voltage and frequency increase with a rise of the rotational speed, the rotational speed of the motor is controlled based on this signal.
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/induction-motor-construction.jpg)
 
 
-# Simple Voltage Control
-Available voltage control methods include control by a transformer or by phase control. when voltage is controlled by using a transformer. This method is not so easy to do with an AC speed control motor. Alternately, the AC voltage can be adjusted by setting the ON/OFF time of every half cycle of the AC voltage (50 or 60Hz) applied to the motor using a switching element (thyristor or triac) that can directly turn on and off the AC voltage as shown Fig. 7 and Fig. 8. Speed control is obtained by the phase control method by controlling the r.m.s. value of the AC voltage.
+##  Simple Voltage Control
+### Available voltage control methods include control by a transformer or by phase control. when voltage is controlled by using a transformer. This method is not so easy to do with an AC speed control motor. Alternately, the AC voltage can be adjusted by setting the ON/OFF time of every half cycle of the AC voltage (50 or 60Hz) applied to the motor using a switching element (thyristor or triac) that can directly turn on and off the AC voltage as shown Fig. 7 and Fig. 8. Speed control is obtained by the phase control method by controlling the r.m.s. value of the AC voltage.
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/voltage-change-by-transformer.jpg)
 
-# Duty Control of ON/OFF
+ ##  Duty Control of ON/OFF
 
-The speed control method of our inverter units is divided into the two types: open-loop control that simply changes the speed and closed-loop control that reduces the speed variation with load changes of the motor.
-1) Open-loop control
+### The speed control method of our inverter units is divided into the two types: open-loop control that simply changes the speed and closed-loop control that reduces the speed variation with load changes of the motor.
+### 1) Open-loop control
 a configuration of the open-loop control in a block diagram
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/open-loop-control.jpg)
 
 
-GEAR
+## GEAR
 
 
-A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape. Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
+### A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape. Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
 
 
-The gears in a transmission are analogous to the wheels in a crossed, belt pulley system. An advantage of gears is that the teeth of a gear prevent slippage.
+### The gears in a transmission are analogous to the wheels in a crossed, belt pulley system. An advantage of gears is that the teeth of a gear prevent slippage.
 
 
-When two gears mesh, if one gear is bigger than the other, a mechanical advantage is produced, with the rotational speeds, and the torques, of the two gears differing in proportion to their diameters.
+### When two gears mesh, if one gear is bigger than the other, a mechanical advantage is produced, with the rotational speeds, and the torques, of the two gears differing in proportion to their diameters.
 
 
-In transmissions with multiple gear ratios—such as bicycles, motorcycles, and cars—the term "gear" as in "first gear" refers to a gear ratio rather than an actual physical gear. The term describes similar devices, even when the gear ratio is continuous rather than discrete, or when the device does not actually contain gears, as in a continuously variable transmission.
+### In transmissions with multiple gear ratios—such as bicycles, motorcycles, and cars—the term "gear" as in "first gear" refers to a gear ratio rather than an actual physical gear. The term describes similar devices, even when the gear ratio is continuous rather than discrete, or when the device does not actually contain gears, as in a continuously variable transmission.
 
-Internal gear
+## Internal gear
 
-An external gear is one with the teeth formed on the outer surface of a cylinder or cone. Conversely, an internal gear is one with the teeth formed on the inner surface of a cylinder or cone. For bevel gears, an internal gear is one with the pitch angle exceeding 90 degrees. Internal gears do not cause output shaft direction reversal
+### An external gear is one with the teeth formed on the outer surface of a cylinder or cone. Conversely, an internal gear is one with the teeth formed on the inner surface of a cylinder or cone. For bevel gears, an internal gear is one with the pitch angle exceeding 90 degrees. Internal gears do not cause output shaft direction reversal
 
-Spur gear
-
-
-Spur gears or straight-cut gears are the simplest type of gear. They consist of a cylinder or disk with teeth projecting radially. Though the teeth are not straight-sided (but usually of special form to achieve a constant drive ratio, mainly involute but less commonly cycloidal), the edge of each tooth is straight and aligned parallel to the axis of rotation. These gears mesh together correctly only if fitted to parallel shafts. No axial thrust is created by the tooth loads. Spur gears are excellent at moderate speeds but tend to be noisy at high speeds
-
-Helical
-
-Helical or "dry fixed" gears offer a refinement over spur gears. The leading edges of the teeth are not parallel to the axis of rotation, but are set at an angle. Since the gear is curved, this angling makes the tooth shape a segment of a helix. Helical gears can be meshed in parallel or crossed orientations. The former refers to when the shafts are parallel to each other; this is the most common orientation. In the latter, the shafts are non-parallel, and in this configuration the gears are sometimes known as "skew gears.
+## Spur gear
 
 
+### Spur gears or straight-cut gears are the simplest type of gear. They consist of a cylinder or disk with teeth projecting radially. Though the teeth are not straight-sided (but usually of special form to achieve a constant drive ratio, mainly involute but less commonly cycloidal), the edge of each tooth is straight and aligned parallel to the axis of rotation. These gears mesh together correctly only if fitted to parallel shafts. No axial thrust is created by the tooth loads. Spur gears are excellent at moderate speeds but tend to be noisy at high speeds
 
-The angled teeth engage more gradually than do spur gear teeth, causing them to run more smoothly and quietly. With parallel helical gears, each pair of teeth first make contact at a single point at one side of the gear wheel; a moving curve of contact then grows gradually across the tooth face to a maximum, then recedes until the teeth break contact at a single point on the opposite side. In spur gears, teeth suddenly meet at a line contact across their entire width, causing stress and noise. Spur gears make a characteristic whine at high speeds. For this reason spur gears are used in low-speed applications and in situations where noise control is not a problem, and helical gears are used in high-speed applications, large power transmission, or where noise abatement is important.The speed is considered high when the pitch line velocity exceeds 25 m/s.
+## Helical
 
-
-A disadvantage of helical gears is a resultant thrust along the axis of the gear, which must be accommodated by appropriate thrust bearings, and a greater degree of sliding friction between the meshing teeth, often addressed with additives in the lubricant
-
-Skew gears
-
-For a "crossed" or "skew" configuration, the gears must have the same pressure angle and normal pitch; however, the helix angle and handedness can be different. The relationship between the two shafts is actually defined by the helix angle(s) of the two shafts and the handedness, as defined:
+### Helical or "dry fixed" gears offer a refinement over spur gears. The leading edges of the teeth are not parallel to the axis of rotation, but are set at an angle. Since the gear is curved, this angling makes the tooth shape a segment of a helix. Helical gears can be meshed in parallel or crossed orientations. The former refers to when the shafts are parallel to each other; this is the most common orientation. In the latter, the shafts are non-parallel, and in this configuration the gears are sometimes known as "skew gears.
 
 
-{\displaystyle E=\beta _{1}+\beta _{2}} E=\beta _{1}+\beta _{2} for gears of the same handedness,
-{\displaystyle E=\beta _{1}-\beta _{2}} E=\beta _{1}-\beta _{2} for gears of opposite handedness,
-where {\displaystyle \beta } \beta  is the helix angle for the gear. The crossed configuration is less mechanically sound because there is only a point contact between the gears, whereas in the parallel configuration there is a line contact.
+
+### The angled teeth engage more gradually than do spur gear teeth, causing them to run more smoothly and quietly. With parallel helical gears, each pair of teeth first make contact at a single point at one side of the gear wheel; a moving curve of contact then grows gradually across the tooth face to a maximum, then recedes until the teeth break contact at a single point on the opposite side. In spur gears, teeth suddenly meet at a line contact across their entire width, causing stress and noise. Spur gears make a characteristic whine at high speeds. For this reason spur gears are used in low-speed applications and in situations where noise control is not a problem, and helical gears are used in high-speed applications, large power transmission, or where noise abatement is important.The speed is considered high when the pitch line velocity exceeds 25 m/s.
 
 
-Quite commonly, helical gears are used with the helix angle of one having the negative of the helix angle of the other; such a pair might also be referred to as having a right-handed helix and a left-handed helix of equal angles. The two equal but opposite angles add to zero: the angle between shafts is zero—that is, the shafts are parallel. Where the sum or the difference (as described in the equations above) is not zero, the shafts are crossed. For shafts crossed at right angles, the helix angles are of the same hand because they must add to 90 degrees. (This is the case with the gears in the illustration above: they mesh correctly in the crossed configuration: for the parallel configuration, one of the helix angles should be reversed. The gears illustrated cannot mesh with the shafts parallel
+### A disadvantage of helical gears is a resultant thrust along the axis of the gear, which must be accommodated by appropriate thrust bearings, and a greater degree of sliding friction between the meshing teeth, often addressed with additives in the lubricant
 
-Herringbone gears
-
-
-Double helical gears overcome the problem of axial thrust presented by single helical gears by using a double set of teeth, slanted in opposite directions. A double helical gear can be thought of as two mirrored helical gears mounted closely together on a common axle. This arrangement cancels out the net axial thrust, since each half of the gear thrusts in the opposite direction, resulting in a net axial force of zero. This arrangement can also remove the need for thrust bearings. However, double helical gears are more difficult to manufacture due to their more complicated shape.
+## Herringbone gears
 
 
-Herringbone gears are a special type of helical gears. They do not have a groove in the middle like some other double helical gears do; the two mirrored helical gears are joined together so that their teeths form a V shape. This can also be applied to bevel gears, as in the final drive of the Citroën Type A.
+### Double helical gears overcome the problem of axial thrust presented by single helical gears by using a double set of teeth, slanted in opposite directions. A double helical gear can be thought of as two mirrored helical gears mounted closely together on a common axle. This arrangement cancels out the net axial thrust, since each half of the gear thrusts in the opposite direction, resulting in a net axial force of zero. This arrangement can also remove the need for thrust bearings. However, double helical gears are more difficult to manufacture due to their more complicated shape.
+
+
+### Herringbone gears are a special type of helical gears. They do not have a groove in the middle like some other double helical gears do; the two mirrored helical gears are joined together so that their teeths form a V shape. This can also be applied to bevel gears, as in the final drive of the Citroën Type A.
 
 
 For both possible rotational directions, there exist two possible arrangements for the oppositely-oriented helical gears or gear faces. One arrangement is called stable, and the other unstable. In a stable arrangement, the helical gear faces are oriented so that each axial force is directed toward the center of the gear. In an unstable arrangement, both axial forces are directed away from the center of the gear. In either arrangement, the total (or net) axial force on each gear is zero when the gears are aligned correctly. If the gears become misaligned in the axial direction, the unstable arrangement generates a net force that may lead to disassembly of the gear train, while the stable arrangement generates a net corrective force. If the direction of rotation is reversed, the direction of the axial thrusts is also reversed, so a stable configuration becomes unstable, and conversely.
@@ -291,85 +279,49 @@ For both possible rotational directions, there exist two possible arrangements f
 Stable double helical gears can be directly interchanged with spur gears without any need for different bearings.
 
 
-Bevel gear
+## Bevel gear
 
-A bevel gear is shaped like a right circular cone with most of its tip cut off. When two bevel gears mesh, their imaginary vertices must occupy the same point. Their shaft axes also intersect at this point, forming an arbitrary non-straight angle between the shafts. The angle between the shafts can be anything except zero or 180 degrees. Bevel gears with equal numbers of teeth and shaft axes at 90 degrees are called miter gears.
-
-Spiral bevel gears
+### A bevel gear is shaped like a right circular cone with most of its tip cut off. When two bevel gears mesh, their imaginary vertices must occupy the same point. Their shaft axes also intersect at this point, forming an arbitrary non-straight angle between the shafts. The angle between the shafts can be anything except zero or 180 degrees. Bevel gears with equal numbers of teeth and shaft axes at 90 degrees are called miter gears.
 
 
-Main article: Spiral bevel gear
-Spiral bevel gears can be manufactured as Gleason types (circular arc with non-constant tooth depth), Oerlikon and Curvex types (circular arc with constant tooth depth), Klingelnberg Cyclo-Palloid (Epicycloid with constant tooth depth) or Klingelnberg Palloid. Spiral bevel gears have the same advantages and disadvantages relative to their straight-cut cousins as helical gears do to spur gears. Straight bevel gears are generally used only at speeds below 5 m/s (1000 ft/min), or, for small gears, 1000 r.p.m.
 
 
-Note: 
-
-The cylindrical gear tooth profile corresponds to an involute, but the bevel gear tooth profile to an octoid. All traditional bevel gear generators (like Gleason, Klingelnberg, Heidenreich & Harbeck, WMW Modul) manufacture bevel gears with an octoidal tooth profile. IMPORTANT: For 5-axis milled bevel gear sets it is important to choose the same calculation / layout like the conventional manufacturing method. Simplified calculated bevel gears on the basis of an equivalent cylindrical gear in normal section with an involute tooth form show a deviant tooth form with reduced tooth strength by 10-28% without offset and 45% with offset [Diss. Hünecke, TU Dresden]. Furthermore, the "involute bevel gear sets" cause more noise.
-
-Hypoid gear
-
-Hypoid gears resemble spiral bevel gears except the shaft axes do not intersect. The pitch surfaces appear conical but, to compensate for the offset shaft, are in fact hyperboloids of revolution.Hypoid gears are almost always designed to operate with shafts at 90 degrees. Depending on which side the shaft is offset to, relative to the angling of the teeth, contact between hypoid gear teeth may be even smoother and more gradual than with spiral bevel gear teeth, but also have a sliding action along the meshing teeth as it rotates and therefore usually require some of the most viscous types of gear oil to avoid it being extruded from the mating tooth faces, the oil is normally designated HP (for hypoid) followed by a number denoting the viscosity. Also, the pinion can be designed with fewer teeth than a spiral bevel pinion, with the result that gear ratios of 60:1 and higher are feasible using a single set of hypoid gears.This style of gear is most common in motor vehicle drive trains, in concert with a differential. Whereas a regular (nonhypoid) ring-and-pinion gear set is suitable for many applications, it is not ideal for vehicle drive trains because it generates more noise and vibration than a hypoid does. Bringing hypoid gears to market for mass-production applications was an engineering improvement of the 1920s.
-
-Crown gear
 
 
-Crown gears or contrate gears are a particular form of bevel gear whose teeth project at right angles to the plane of the wheel; in their orientation the teeth resemble the points on a crown. A crown gear can only mesh accurately with another bevel gear, although crown gears are sometimes seen meshing with spur gears. A crown gear is also sometimes meshed with an escapement such as found in mechanical clocks.
+## Hypoid gear
 
-Worms resemble screws. A worm is meshed with a worm wheel, which looks similar to a spur gear.
+### Hypoid gears resemble spiral bevel gears except the shaft axes do not intersect. The pitch surfaces appear conical but, to compensate for the offset shaft, are in fact hyperboloids of revolution.Hypoid gears are almost always designed to operate with shafts at 90 degrees. Depending on which side the shaft is offset to, relative to the angling of the teeth, contact between hypoid gear teeth may be even smoother and more gradual than with spiral bevel gear teeth, but also have a sliding action along the meshing teeth as it rotates and therefore usually require some of the most viscous types of gear oil to avoid it being extruded from the mating tooth faces, the oil is normally designated HP (for hypoid) followed by a number denoting the viscosity. Also, the pinion can be designed with fewer teeth than a spiral bevel pinion, with the result that gear ratios of 60:1 and higher are feasible using a single set of hypoid gears.This style of gear is most common in motor vehicle drive trains, in concert with a differential. Whereas a regular (nonhypoid) ring-and-pinion gear set is suitable for many applications, it is not ideal for vehicle drive trains because it generates more noise and vibration than a hypoid does. Bringing hypoid gears to market for mass-production applications was an engineering improvement of the 1920s.
 
-Worm-and-gear sets are a simple and compact way to achieve a high torque, low speed gear ratio. For example, helical gears are normally limited to gear ratios of less than 10:1 while worm-and-gear sets vary from 10:1 to 500:1.[22] A disadvantage is the potential for considerable sliding action, leading to low efficiency.[23]
-
-A worm gear is a species of helical gear, but its helix angle is usually somewhat large (close to 90 degrees) and its body is usually fairly long in the axial direction. These attributes give it screw like qualities. The distinction between a worm and a helical gear is that at least one tooth persists for a full rotation around the helix. If this occurs, it is a 'worm'; if not, it is a 'helical gear'. A worm may have as few as one tooth. If that tooth persists for several turns around the helix, the worm appears, superficially, to have more than one tooth, but what one in fact sees is the same tooth reappearing at intervals along the length of the worm. The usual screw nomenclature applies: a one-toothed worm is called single thread or single start; a worm with more than one tooth is called multiple thread or multiple start. The helix angle of a worm is not usually specified. Instead, the lead angle, which is equal to 90 degrees minus the helix angle, is given.
-
-Worm and gear set
-
-In a worm-and-gear set, the worm can always drive the gear. However, if the gear attempts to drive the worm, it may or may not succeed. Particularly if the lead angle is small, the gear's teeth may simply lock against the worm's teeth, because the force component circumferential to the worm is not sufficient to overcome friction. In traditional music boxes, however, the gear drives the worm, which has a large helix angle. This mesh drives the speed-limiter vanes which are mounted on the worm shaft.
+## Crown gear
 
 
-Worm-and-gear sets that do lock are called self locking, which can be used to advantage, as when it is desired to set the position of a mechanism by turning the worm and then have the mechanism hold that position. An example is the machine head found on some types of stringed instruments.
+### Crown gears or contrate gears are a particular form of bevel gear whose teeth project at right angles to the plane of the wheel; in their orientation the teeth resemble the points on a crown. A crown gear can only mesh accurately with another bevel gear, although crown gears are sometimes seen meshing with spur gears. A crown gear is also sometimes meshed with an escapement such as found in mechanical clocks.Worm-and-gear sets are a simple and compact way to achieve a high torque, low speed gear ratio. For example, helical gears are normally limited to gear ratios of less than 10:1 while worm-and-gear sets vary from 10:1 to 500:1.[22] A disadvantage is the potential for considerable sliding action, leading to low efficiency.[23]
 
-If the gear in a worm-and-gear set is an ordinary helical gear only a single point of contact is achieved. If medium to high power transmission is desired, the tooth shape of the gear is modified to achieve more intimate contact by making both gears partially envelop each other. This is done by making both concave and joining them at a saddle point; this is called a cone-drive or "Double enveloping".
+### A worm gear is a species of helical gear, but its helix angle is usually somewhat large (close to 90 degrees) and its body is usually fairly long in the axial direction. These attributes give it screw like qualities. The distinction between a worm and a helical gear is that at least one tooth persists for a full rotation around the helix. If this occurs, it is a 'worm'; if not, it is a 'helical gear'. A worm may have as few as one tooth. If that tooth persists for several turns around the helix, the worm appears, superficially, to have more than one tooth, but what one in fact sees is the same tooth reappearing at intervals along the length of the worm. The usual screw nomenclature applies: a one-toothed worm is called single thread or single start; a worm with more than one tooth is called multiple thread or multiple start. The helix angle of a worm is not usually specified. Instead, the lead angle, which is equal to 90 degrees minus the helix angle, is given.
 
-Worm gears can be right or left-handed, following the long-established practice for screw threads.
+## Worm and gear set
 
-Non-circular gears
-
-Non-circular gears are designed for special purposes. While a regular gear is optimized to transmit torque to another engaged member with minimum noise and wear and maximum efficiency, a non-circular gear's main objective might be ratio variations, axle displacement oscillations and more. Common applications include textile machines, potentiometers and continuously variable transmissions.
-
-Rack and pinion gearing
-
-A rack is a toothed bar or rod that can be thought of as a sector gear with an infinitely large radius of curvature. Torque can be converted to linear force by meshing a rack with a pinion: the pinion turns; the rack moves in a straight line. Such a mechanism is used in automobiles to convert the rotation of the steering wheel into the left-to-right motion of the tie rod(s). Racks also feature in the theory of gear geometry, where, for instance, the tooth shape of an interchangeable set of gears may be specified for the rack, (infinite radius), and the tooth shapes for gears of particular actual radii are then derived from that. The rack and pinion gear type is employed in a rack railway
+### In a worm-and-gear set, the worm can always drive the gear. However, if the gear attempts to drive the worm, it may or may not succeed. Particularly if the lead angle is small, the gear's teeth may simply lock against the worm's teeth, because the force component circumferential to the worm is not sufficient to overcome friction. In traditional music boxes, however, the gear drives the worm, which has a large helix angle. This mesh drives the speed-limiter vanes which are mounted on the worm shaft.
 
 
-Epicyclic gearing
 
-In epicyclic gearing one or more of the gear axes moves. Examples are sun and planet gearing (see below), cycloidal drive, and mechanical differentials.
+## Non-circular gears
 
-Sun (yellow) and planet (red) gearing
-
-
-Sun and planet gearing is a method of converting reciprocating motion into rotary motion that was used in steam engines. James Watt used it on his early steam engines to get around the patent on the crank, but it also provided the advantage of increasing the flywheel speed so Watt could use a lighter flywheel.
-
-In the illustration, the sun is yellow, the planet red, the reciprocating arm is blue, the flywheel is green and the driveshaft is gray.
-
-Harmonic gearing
+### Non-circular gears are designed for special purposes. While a regular gear is optimized to transmit torque to another engaged member with minimum noise and wear and maximum efficiency, a non-circular gear's main objective might be ratio variations, axle displacement oscillations and more. Common applications include textile machines, potentiometers and continuously variable transmissions.
 
 
-A harmonic gear or strain wave gear is a specialized gearing mechanism often used in industrial motion control, robotics and aerospace for its advantages over traditional gearing systems, including lack of backlash, compactness and high gear ratios.
-Cage gear
-
-A cage gear, also called a lantern gear or lantern pinion, has cylindrical rods for teeth, parallel to the axle and arranged in a circle around it, much as the bars on a round bird cage or lantern. The assembly is held together by disks at each end, into which the tooth rods and axle are set. Cage gears are more efficient than solid pinions,[citation needed] and dirt can fall through the rods rather than becoming trapped and increasing wear. They can be constructed with very simple tools as the teeth are not formed by cutting or milling, but rather by drilling holes and inserting rods.
-
-Magnetic gear
-
-Sometimes used in clocks, the cage gear should always be driven by a gearwheel, not used as the driver. The cage gear was not initially favoured by conservative clock makers. It became popular in turret clocks where dirty working conditions were most commonplace. Domestic American clock movements often used them.
 
 
-All cogs of each gear component of magnetic gears act as a constant magnet with periodic alternation of opposite magnetic poles on mating surfaces. Gear components are mounted with a backlash capability similar to other mechanical gearings. Although they cannot exert as much force as a traditional gear, such gears work without touching and so are immune to wear, have very low noise and can slip without damage making them very reliable.They can be used in configurations that are not possible for gears that must be physically touching and can operate with a non-metallic barrier completely separating the driving force from the load. The magnetic coupling can transmit force into a hermetically sealed enclosure without using a radial shaft seal, which may leak.
+
+## Magnetic gear
+
+### Sometimes used in clocks, the cage gear should always be driven by a gearwheel, not used as the driver. The cage gear was not initially favoured by conservative clock makers. It became popular in turret clocks where dirty working conditions were most commonplace. Domestic American clock movements often used them.
+
+
 
 ## How does an Ultrasonic Distance Sensor work?
 
-The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how long it takes for the echo of the sound to reflect back. The sensor has 2 openings on its front. One opening transmits ultrasonic waves, (like a tiny speaker), the other receives them, (like a tiny microphone).
+### The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how long it takes for the echo of the sound to reflect back. The sensor has 2 openings on its front. One opening transmits ultrasonic waves, (like a tiny speaker), the other receives them, (like a tiny microphone).
 
 # DIFFERENT MECHANISM USED IN THE LOCOMOTION OF A BUG BOT
 ## Design of six-legged walking insect robot with parallel mechanism
@@ -467,7 +419,7 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 [9];zoogolystudies.com
 
 [10];NCERT information 12th GRADE
-
+IMAGES:
 figure 1.4[4]: https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161 
 
 figure 1.5[5]:https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161 
