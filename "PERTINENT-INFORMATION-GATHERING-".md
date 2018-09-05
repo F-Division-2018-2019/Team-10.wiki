@@ -229,6 +229,51 @@ a configuration of the open-loop control in a block diagram
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/open-loop-control.jpg)
 
+## Relay
+### A relay is an electrically operated switch. Many relays use an electromagnet to mechanically operate a switch, but other operating principles are also used, such as solid-state relays. Relays are used where it is necessary to control a circuit by a separate low-power signal, or where several circuits must be controlled by one signal. The first relays were used in long distance telegraph circuits as amplifiers: they repeated the signal coming in from one circuit and re-transmitted it on another circuit. Relays were used extensively in telephone exchanges and early computers to perform logical operations.
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/60/Latching_relay_bistable_permanent_magnet.jpg)
+
+
+## Different Types of Relays
+
+### Depending on the operating principle and structural features relays are of different types such as electromagnetic relays, thermal relays, power varied relays, multi-dimensional relays, and so on, with varied ratings, sizes and applications.
+
+## Electromagnetic Relays
+
+### These relays are constructed with electrical, mechanical and magnetic components, and have operating coil and mechanical contacts. Therefore, when the coil gets activated by a  supply system, these mechanical contacts gets opened or closed. The 
+MECHANISM.
+These relays can work with both AC and DC supply and attract a metal bar or a piece of metal when power is supplied to the coil. This can be a plunger being drawn towards the solenoid or an armature being attracted towards the poles of an electromagnet as shown in the figure. These relays don’t have any time delays so these are used for instantaneous operation.
+![](https://c1.staticflickr.com/4/3698/13462977243_d480e5440a.jpg)
+
+## Solid State Relays
+
+### Solid State uses solid state components to perform the switching operation without moving any parts. Since the control energy required is much lower compared with the output power to be controlled by this relay that results the power gain higher when compared to the electromagnetic relays. These are of different types: reed relay coupled SSR, transformer coupled SSR, photo-coupled SSR, and so on.
+
+## Hybrid Relay
+
+### These relays are composed of electromagnetic relays and electronic components. Usually, the input part contains the electronic circuitry that performs rectification and the other control functions, and the output part include electromagnetic relay.
+
+## Thermal Relay
+
+### These relays are based on the effects of heat, which means – the rise in the ambient temperature from the limit, directs the contacts to switch from one position to other. These are mainly used in motor protection and consist of bimetallic elements like temperature sensors as well as control elements. Thermal overload relays are the best examples of these relays.
+
+## Reed Relay
+
+### Reed Relays consist of a pair of magnetic strips (also called as reed) that is sealed within a glass tube. This reed acts as both an armature and a contact blade.  The magnetic field applied to the coil is wrapped around this tube that makes these reeds move so that switching operation is performed.
+![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Reedrelay.jpg)
+
+## APPLICAIONS OF RELAY
+
+### 1.Relay drive by means of a transistor
+
+### 2.Relay drive by means of a SCR
+
+### 3.LED series and parallel connections
+
+### 4.Power source of circuit
+
+### 5.PC board design
 
 ## GEAR
 
@@ -270,47 +315,21 @@ a configuration of the open-loop control in a block diagram
 ### Double helical gears overcome the problem of axial thrust presented by single helical gears by using a double set of teeth, slanted in opposite directions. A double helical gear can be thought of as two mirrored helical gears mounted closely together on a common axle. This arrangement cancels out the net axial thrust, since each half of the gear thrusts in the opposite direction, resulting in a net axial force of zero. This arrangement can also remove the need for thrust bearings. However, double helical gears are more difficult to manufacture due to their more complicated shape.
 
 
-### Herringbone gears are a special type of helical gears. They do not have a groove in the middle like some other double helical gears do; the two mirrored helical gears are joined together so that their teeths form a V shape. This can also be applied to bevel gears, as in the final drive of the Citroën Type A.
-
-
-For both possible rotational directions, there exist two possible arrangements for the oppositely-oriented helical gears or gear faces. One arrangement is called stable, and the other unstable. In a stable arrangement, the helical gear faces are oriented so that each axial force is directed toward the center of the gear. In an unstable arrangement, both axial forces are directed away from the center of the gear. In either arrangement, the total (or net) axial force on each gear is zero when the gears are aligned correctly. If the gears become misaligned in the axial direction, the unstable arrangement generates a net force that may lead to disassembly of the gear train, while the stable arrangement generates a net corrective force. If the direction of rotation is reversed, the direction of the axial thrusts is also reversed, so a stable configuration becomes unstable, and conversely.
-
-
 Stable double helical gears can be directly interchanged with spur gears without any need for different bearings.
-
 
 ## Bevel gear
 
 ### A bevel gear is shaped like a right circular cone with most of its tip cut off. When two bevel gears mesh, their imaginary vertices must occupy the same point. Their shaft axes also intersect at this point, forming an arbitrary non-straight angle between the shafts. The angle between the shafts can be anything except zero or 180 degrees. Bevel gears with equal numbers of teeth and shaft axes at 90 degrees are called miter gears.
 
 
-
-
-
-
 ## Hypoid gear
 
 ### Hypoid gears resemble spiral bevel gears except the shaft axes do not intersect. The pitch surfaces appear conical but, to compensate for the offset shaft, are in fact hyperboloids of revolution.Hypoid gears are almost always designed to operate with shafts at 90 degrees. Depending on which side the shaft is offset to, relative to the angling of the teeth, contact between hypoid gear teeth may be even smoother and more gradual than with spiral bevel gear teeth, but also have a sliding action along the meshing teeth as it rotates and therefore usually require some of the most viscous types of gear oil to avoid it being extruded from the mating tooth faces, the oil is normally designated HP (for hypoid) followed by a number denoting the viscosity. Also, the pinion can be designed with fewer teeth than a spiral bevel pinion, with the result that gear ratios of 60:1 and higher are feasible using a single set of hypoid gears.This style of gear is most common in motor vehicle drive trains, in concert with a differential. Whereas a regular (nonhypoid) ring-and-pinion gear set is suitable for many applications, it is not ideal for vehicle drive trains because it generates more noise and vibration than a hypoid does. Bringing hypoid gears to market for mass-production applications was an engineering improvement of the 1920s.
-
-## Crown gear
-
-
-### Crown gears or contrate gears are a particular form of bevel gear whose teeth project at right angles to the plane of the wheel; in their orientation the teeth resemble the points on a crown. A crown gear can only mesh accurately with another bevel gear, although crown gears are sometimes seen meshing with spur gears. A crown gear is also sometimes meshed with an escapement such as found in mechanical clocks.Worm-and-gear sets are a simple and compact way to achieve a high torque, low speed gear ratio. For example, helical gears are normally limited to gear ratios of less than 10:1 while worm-and-gear sets vary from 10:1 to 500:1.[22] A disadvantage is the potential for considerable sliding action, leading to low efficiency.[23]
-
-### A worm gear is a species of helical gear, but its helix angle is usually somewhat large (close to 90 degrees) and its body is usually fairly long in the axial direction. These attributes give it screw like qualities. The distinction between a worm and a helical gear is that at least one tooth persists for a full rotation around the helix. If this occurs, it is a 'worm'; if not, it is a 'helical gear'. A worm may have as few as one tooth. If that tooth persists for several turns around the helix, the worm appears, superficially, to have more than one tooth, but what one in fact sees is the same tooth reappearing at intervals along the length of the worm. The usual screw nomenclature applies: a one-toothed worm is called single thread or single start; a worm with more than one tooth is called multiple thread or multiple start. The helix angle of a worm is not usually specified. Instead, the lead angle, which is equal to 90 degrees minus the helix angle, is given.
-
-## Worm and gear set
-
-### In a worm-and-gear set, the worm can always drive the gear. However, if the gear attempts to drive the worm, it may or may not succeed. Particularly if the lead angle is small, the gear's teeth may simply lock against the worm's teeth, because the force component circumferential to the worm is not sufficient to overcome friction. In traditional music boxes, however, the gear drives the worm, which has a large helix angle. This mesh drives the speed-limiter vanes which are mounted on the worm shaft.
-
 
 
 ## Non-circular gears
 
 ### Non-circular gears are designed for special purposes. While a regular gear is optimized to transmit torque to another engaged member with minimum noise and wear and maximum efficiency, a non-circular gear's main objective might be ratio variations, axle displacement oscillations and more. Common applications include textile machines, potentiometers and continuously variable transmissions.
-
-
-
 
 
 ## Magnetic gear
