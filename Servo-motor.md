@@ -76,5 +76,6 @@ Time = the time between when an ultrasonic wave is transmitted and when it is re
 You divide this number by 2 because the sound wave has to travel to the object and back.
 Speed control methods of the various speed control motors
 
+ 
 
 
