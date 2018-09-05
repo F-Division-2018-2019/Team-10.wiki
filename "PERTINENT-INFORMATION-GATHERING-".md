@@ -48,24 +48,24 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
                                                  
          figure 1.1[1]
 # DC MOTOR
-An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.[2]
+### An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.[2]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif/220px-Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
 
         figure 1.2[2]
 ## LED
-A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.[3]
+### A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.[3]
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
         figure 1.3[3]
 ## RESISTOR
-Resistor is a part of circuit which opposes flow of current
+### Resistor is a part of circuit which opposes flow of current.It  is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161)
                
                                 figure1.4[4]
 ##  Photo sensors
 
-A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused).[4]
+### A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused).[4]
 
 ![](https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161)
 
@@ -83,7 +83,7 @@ Arduino is an open source computer hardware and software company, project, and u
                         figure 1.7[7]
  # Batteries
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars.[7] 
-# lithum ion  battery
+##  lithium ion  battery
 A lithium-ion battery or Li-ion battery is a type of rechargeable battery in which lithium ions move from the negative electrode to the positive electrode during discharge and back when charging.
 
 ![](https://tse3.mm.bing.net/th?id=OIP.dxkHS4tD2E10B6U5LEMEiQHaHa&pid=15.1&P=0&w=300&h=300)
@@ -92,127 +92,123 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 
 ![](https://tse3.mm.bing.net/th?id=OIP.hdsZh7H7lir7fR2bUXzamQHaHa&pid=15.1&P=0&w=300&h=300)
 
-# Ultra sonic sensor 
+## Ultra sonic sensor 
 
 ![](https://www.inventelectronics.com/wp-content/uploads/2017/03/hcsr04-ultrasonic-sensor.jpg)
 
-An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. [8].Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]     figure 1.9[9]
+### An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. [8].Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]     figure 1.9[9]
 
-# IR SENSORS 
-Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver
+## IR SENSORS 
+### Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg )
 
-# IR Transmitter 
-Infrared Transmitter is a light emitting diode (LED) which emits infrared radiations. 
+## IR Transmitter 
+### Infrared Transmitter is a light emitting diode (LED) which emits infrared radiations. 
 Hence, they are called IR LED’s. Even though an IR LED looks like a normal LED, the radiation emitted by it is invisible to the human eye
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-LED.png )
 
 
-# IR Receiver 
-Infrared receivers are also called as infrared sensors as they detect the radiation from an IR transmitter. IR receivers come in the form of photodiodes and phototransistors. Infrared Photodiodes are different from normal photo diodes as they detect only infrared radiation
+## IR Receiver 
+### Infrared receivers are also called as infrared sensors as they detect the radiation from an IR transmitter. IR receivers come in the form of photodiodes and phototransistors. Infrared Photodiodes are different from normal photo diodes as they detect only infrared radiation
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-Receiver.jpg )
 
-# Principle of Working 
-The principle of an IR sensor working as an Object Detection Sensor can be explained using the following figure. An IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. 
+## Principle of Working 
+### The principle of an IR sensor working as an Object Detection Sensor can be explained using the following figure. An IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. 
 
 
 
 When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.
 
 
-# Antennae
-1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
+##  Antennae
+### 1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
 
-2.Zoology. one of the jointed, movable, sensory appendages occurring in pairs on the heads of insects and most other arthropods[9]
+### 2.Zoology. one of the jointed, movable, sensory appendages occurring in pairs on the heads of insects and most other arthropods[9]
 
-# Eyes
-(a) Compound eyes of cockroach are large, black, kidney-shaped structure. .
-(b) It is situated dorsolaterally on the head.
-© Eye consists of about 2000 similar hexagonal units called ommatidium, each capable of forming an image.
-(d) The eyes are covered externally with a transparent cuticle called the cornea. .
-(e) Each ommatidium is composed of corneal lens, distal pigment cells around the pigment cone.
-(f) It has retinule forming rhabdome and optic nerve.[10]
-# wings
-They have very muscular and hard (thin&thick)wings
 
-# Servo motors
+##  wings
+### They have very muscular and hard (thin&thick)wings.
 
-The Servo Motor is a commonly used motor for high technology devices in various industries like automation. This motor is a self-controlled electrical device, that switch part of a machine with high productivity and great accuracy. The o/p shaft of this motor can be stimulated to a specific angle. These motors are mainly used in different applications like home electronics, cars, toys, airplanes, etc.
 
-Types of Servo Motor
 
-These motors are classified into different types based on their application like Brushless DC , AC , continuous rotation, linear and positional rotation, etc. Typical servo motors contain of three wires such as, power control and ground. The outline and dimension of these motors depend on their applications. The most common type of this motor is an RC servo motor used in interest applications like robotics due to their ease, reliability and affordability of control by microprocessors.
+## Servo motors
 
-DC Servo Motor
+### The Servo Motor is a commonly used motor for high technology devices in various industries like automation. This motor is a self-controlled electrical device, that switch part of a machine with high productivity and great accuracy. The o/p shaft of this motor can be stimulated to a specific angle. These motors are mainly used in different applications like home electronics, cars, toys, airplanes, etc.
+
+## Types of Servo Motor
+
+### These motors are classified into different types based on their application like Brushless DC , AC , continuous rotation, linear and positional rotation, etc. Typical servo motors contain of three wires such as, power control and ground. The outline and dimension of these motors depend on their applications. The most common type of this motor is an RC servo motor used in interest applications like robotics due to their ease, reliability and affordability of control by microprocessors.
+
+## DC Servo Motor
 
 ![](https://inverterdrive.com/prodimage/600_Parvex-RS440GR1000-1.jpg)
 
-Generally, this motor has a separate DC source in the winding and the armature winding field. The control can be archived either by controlling the armature current or field current. Field control comprises some benefits over armature control. Similarly, armature control comprises some benefits over field control. Based on the uses the control should be functional to the DC servo motor. This motor offers very precise and also quickly react to start or stop commands due to the low armature inductive reactance. These motors are used in related equipment’s and computerized mathematically controlled machines.
+### Generally, this motor has a separate DC source in the winding and the armature winding field. The control can be archived either by controlling the armature current or field current. Field control comprises some benefits over armature control. Similarly, armature control comprises some benefits over field control. Based on the uses the control should be functional to the DC servo motor. This motor offers very precise and also quickly react to start or stop commands due to the low armature inductive reactance. These motors are used in related equipment’s and computerized mathematically controlled machines.
 
-AC Servo Motor
+## AC Servo Motor
 
 ![](https://www.ato.com/content/images/thumbs/0000596_75-kw-ac-servo-motor-380v-96-nm-1500-rpm_550.jpeg)
 
-This motor includes encoder which is usedwith controllers for giving closed loop control and also feedback. This motor can be employed to high accuracy and also controlled exactly as required for the applications. Often these motors have advanced designs of easiness or better bearings and some simple designs also use higher voltages in order to achieve greater torque. AC motor applications, mainly involve in robotics, automation, CNC machinery,etc.
+### This motor includes encoder which is usedwith controllers for giving closed loop control and also feedback. This motor can be employed to high accuracy and also controlled exactly as required for the applications. Often these motors have advanced designs of easiness or better bearings and some simple designs also use higher voltages in order to achieve greater torque. AC motor applications, mainly involve in robotics, automation, CNC machinery,etc.
 
-Positional Rotation Servo Motor
+## Positional Rotation Servo Motor
 
 ![](https://cdn.sparkfun.com//assets/parts/2/9/1/1/09347-1.jpg)
 
-This is a most common type of motor and the o/p of the shaft rotates in about 180o. It comprises physical stops situated in the gear device to stop revolving outside limits to protect the rotation sensor. These common servomotors include in radio controlled cars, radio controlled water, toys, aircraft, robots, and many other applications.
+### This is a most common type of motor and the o/p of the shaft rotates in about 180o. It comprises physical stops situated in the gear device to stop revolving outside limits to protect the rotation sensor. These common servomotors include in radio controlled cars, radio controlled water, toys, aircraft, robots, and many other applications.
 
-Continuous Rotation Servo Motor
+## Continuous Rotation Servo Motor
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41XKbWvnYIL._SX342_.jpg)
 
-This motor is quite correlated to the common positional rotation servo motor, but it can move in any direction indefinitely. As per the speed & direction of rotation, the control signal rather than set the static position of the servo is assumed.The range of potential commands causes the motor to rotate clockwise or anticlockwise as chosen, at varying speed, depending on the command signal. This kind of motor is used in a radar dish and it can be used as a drive motor on a mobile robot.
+### This motor is quite correlated to the common positional rotation servo motor, but it can move in any direction indefinitely. As per the speed & direction of rotation, the control signal rather than set the static position of the servo is assumed.The range of potential commands causes the motor to rotate clockwise or anticlockwise as chosen, at varying speed, depending on the command signal. This kind of motor is used in a radar dish and it can be used as a drive motor on a mobile robot.
 
-Linear Servo Motor
+## Linear Servo Motor
 
 ![](http://www.nipponpulse.com/images/sized/images/uploads/content/3_lsms_2-181x137.jpeg)
 
-This motor is also similar the positional rotation servo motor, that is discussed above, but with an extra gears to alter the o/p from circular to back-and-forth. These motors are not simple to find, but sometimes you can find them at hobby stores where they are used as actuators in higher model airplanes.
+### This motor is also similar the positional rotation servo motor, that is discussed above, but with an extra gears to alter the o/p from circular to back-and-forth. These motors are not simple to find, but sometimes you can find them at hobby stores where they are used as actuators in higher model airplanes.
 
 ## Servo Motor Working
 
-An exclusive design of this motor is suggested in controlling applications like the robotics. Basically, they are used to change the speed control at high torques and correct positioning. The required parts for this motor are highly developed controller and motor position sensor.These motors can be classified according the motor controlled by servomechanism. If a DC motor is controlled using this machine, then it is called as a DC servo motor. These motors are obtainable in power ratings from segment of a watt to 100 watts.The servo motor’s rotor is designed lengthier and smaller in width so that it has low inertia.
+### An exclusive design of this motor is suggested in controlling applications like the robotics. Basically, they are used to change the speed control at high torques and correct positioning. The required parts for this motor are highly developed controller and motor position sensor.These motors can be classified according the motor controlled by servomechanism. If a DC motor is controlled using this machine, then it is called as a DC servo motor. These motors are obtainable in power ratings from segment of a watt to 100 watts.The servo motor’s rotor is designed lengthier and smaller in width so that it has low inertia.
 
 ## Applications of Servo Motor
 
-The servo motor is a small and effective motor and it can be used in some serious applications like precise position control.The controlling of this motor can be done with a PWM (pulse width modulator) signal. The applications of these motors mainly include in industrial robotics, computers, toys, CD/DVD players, etc. These motors are widely used in some applications where a specific task is to be done regularly in an exact manner.
+### The servo motor is a small and effective motor and it can be used in some serious applications like precise position control.The controlling of this motor can be done with a PWM (pulse width modulator) signal. The applications of these motors mainly include in industrial robotics, computers, toys, CD/DVD players, etc. These motors are widely used in some applications where a specific task is to be done regularly in an exact manner.
 
-Applications of Servo Motor
+## Applications of Servo Motor
 
-This motor is used to activate movements in robotics for giving the arm to its exact angle.
+### 1. This motor is used to activate movements in robotics for giving the arm to its exact angle.
 
-This motor is used to start, move and also stop the conveyor belts carrying the product along with many stages. For example, bottling, packaging and product labeling.
+### 2.This motor is used to start, move and also stop the conveyor belts carrying the product along with many stages. For example, bottling, packaging and product labeling.
 
-3.This motor can be used in the camera to set a lens of the camera to enhance the focus of images
+### 3.This motor can be used in the camera to set a lens of the camera to enhance the focus of images
 
-4.This motor is built into the camera to correct a lens of the camera to improve out of focus images.
+### 4.This motor is built into the camera to correct a lens of the camera to improve out of focus images.
 
-5.This motor can be used to control the robotic vehicle by controlling robot wheels,speed, generating plenty torque to move and also start and stop the robot.
+### 5.This motor can be used to control the robotic vehicle by controlling robot wheels,speed, generating plenty torque to move and also start and stop the robot.
 
-6.It can be used in solar tracking system to set the angle of the solar panel so that panel stays to face the sun.
+### 6.It can be used in solar tracking system to set the angle of the solar panel so that panel stays to face the sun.
 
-7.This motor is used in milling machines for metal cutting and forming to provide specific motion.
+### 7.This motor is used in milling machines for metal cutting and forming to provide specific motion.
 
-8.This is used in Textile industries to control and knitting machines like spinning, weaving.
+### 8.This is used in Textile industries to control and knitting machines like spinning, weaving.
 
-9.This motor is used in automatic door opening and closing in public places like hospitals, theaters and supermarkets.
+### 9.This motor is used in automatic door opening and closing in public places like hospitals, theaters and supermarkets.
 
-# Speed control methods of the various speed control motors
+##  Speed control methods of the various speed control motors
 
 The output control method of a speed control circuit can be divided roughly into two groups: phase control and inverter control, which make up the product groups
 
-# Classification of Speed Control Motors
+## Classification of Speed Control Motors
 
 Construction of Motor
 
-The construction of the single phase and three-phase induction motors includes a stator where the primary winding is wound and a basket-shaped, solid aluminum die cast rotor. The rotor is low-cost because the structure is simple and does not use a magnet.
+### The construction of the single phase and three-phase induction motors includes a stator where the primary winding is wound and a basket-shaped, solid aluminum die cast rotor. The rotor is low-cost because the structure is simple and does not use a magnet.
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/classification-speed-control-motors.jpg)
 # AC Speed Control Motor System
 
