@@ -40,4 +40,24 @@ Applications of Servo Motor
 
 The servo motor is a small and effective motor and it can be used in some serious applications like precise position control.The controlling of this motor can be done with a PWM (pulse width modulator) signal. The applications of these motors mainly include in industrial robotics, computers, toys, CD/DVD players, etc. These motors are widely used in some applications where a specific task is to be done regularly in an exact manner.
 
+Applications of Servo Motor
+
+1. This motor is used to activate movements in robotics for giving the arm to its exact angle.
+
+2. This motor is used to start, move and also stop the conveyor belts carrying the product along with many stages. For example, bottling, packaging and product labeling.
+
+3.This motor can be used in the camera to set a lens of the camera to enhance the focus of images
+
+4.This motor is built into the camera to correct a lens of the camera to improve out of focus images.
+
+5.This motor can be used to control the robotic vehicle by controlling robot wheels,speed, generating plenty torque to move and also start and stop the robot.
+
+6.It can be used in solar tracking system to set the angle of the solar panel so that panel stays to face the sun.
+
+7.This motor is used in milling machines for metal cutting and forming to provide specific motion.
+
+8.This is used in Textile industries to control and knitting machines like spinning, weaving.
+
+9.This motor is used in automatic door opening and closing in public places like hospitals, theaters and supermarkets.
+
 
