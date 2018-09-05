@@ -60,4 +60,21 @@ Applications of Servo Motor
 
 9.This motor is used in automatic door opening and closing in public places like hospitals, theaters and supermarkets.
 
+How does an Ultrasonic Distance Sensor work?
 
+
+
+The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how long it takes for the echo of the sound to reflect back. The sensor has 2 openings on its front. One opening transmits ultrasonic waves, (like a tiny speaker), the other receives them, (like a tiny microphone).
+
+The speed of sound is approximately 341 meters (1100 feet) per second in air. The ultrasonic sensor uses this information along with the time difference between sending and receiving the sound pulse to determine the distance to an object. It uses the following mathematical equation:
+
+
+Distance = Time x Speed of Sound divided by 2
+
+
+Time = the time between when an ultrasonic wave is transmitted and when it is received
+You divide this number by 2 because the sound wave has to travel to the object and back.
+
+
+
+	
