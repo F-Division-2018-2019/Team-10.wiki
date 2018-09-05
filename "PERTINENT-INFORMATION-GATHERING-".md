@@ -267,10 +267,63 @@ For a "crossed" or "skew" configuration, the gears must have the same pressure a
 where {\displaystyle \beta } \beta  is the helix angle for the gear. The crossed configuration is less mechanically sound because there is only a point contact between the gears, whereas in the parallel configuration there is a line contact.
 
 
-Quite commonly, helical gears are used with the helix angle of one having the negative of the helix angle of the other; such a pair might also be referred to as having a right-handed helix and a left-handed helix of equal angles. The two equal but opposite angles add to zero: the angle between shafts is zero—that is, the shafts are parallel. Where the sum or the difference (as described in the equations above) is not zero, the shafts are crossed. For shafts crossed at right angles, the helix angles are of the same hand because they must add to 90 degrees. (This is the case with the gears in the illustration above: they mesh correctly in the crossed configuration: for the parallel configuration, one of the helix angles should be reversed. The gears illustrated cannot mesh with the shafts parallel.
+Quite commonly, helical gears are used with the helix angle of one having the negative of the helix angle of the other; such a pair might also be referred to as having a right-handed helix and a left-handed helix of equal angles. The two equal but opposite angles add to zero: the angle between shafts is zero—that is, the shafts are parallel. Where the sum or the difference (as described in the equations above) is not zero, the shafts are crossed. For shafts crossed at right angles, the helix angles are of the same hand because they must add to 90 degrees. (This is the case with the gears in the illustration above: they mesh correctly in the crossed configuration: for the parallel configuration, one of the helix angles should be reversed. The gears illustrated cannot mesh with the shafts parallel
+
+Herringbone gears
 
 
+Double helical gears overcome the problem of axial thrust presented by single helical gears by using a double set of teeth, slanted in opposite directions. A double helical gear can be thought of as two mirrored helical gears mounted closely together on a common axle. This arrangement cancels out the net axial thrust, since each half of the gear thrusts in the opposite direction, resulting in a net axial force of zero. This arrangement can also remove the need for thrust bearings. However, double helical gears are more difficult to manufacture due to their more complicated shape.
 
+
+Herringbone gears are a special type of helical gears. They do not have a groove in the middle like some other double helical gears do; the two mirrored helical gears are joined together so that their teeths form a V shape. This can also be applied to bevel gears, as in the final drive of the Citroën Type A.
+
+
+For both possible rotational directions, there exist two possible arrangements for the oppositely-oriented helical gears or gear faces. One arrangement is called stable, and the other unstable. In a stable arrangement, the helical gear faces are oriented so that each axial force is directed toward the center of the gear. In an unstable arrangement, both axial forces are directed away from the center of the gear. In either arrangement, the total (or net) axial force on each gear is zero when the gears are aligned correctly. If the gears become misaligned in the axial direction, the unstable arrangement generates a net force that may lead to disassembly of the gear train, while the stable arrangement generates a net corrective force. If the direction of rotation is reversed, the direction of the axial thrusts is also reversed, so a stable configuration becomes unstable, and conversely.
+
+
+Stable double helical gears can be directly interchanged with spur gears without any need for different bearings.
+
+
+Bevel gear
+
+A bevel gear is shaped like a right circular cone with most of its tip cut off. When two bevel gears mesh, their imaginary vertices must occupy the same point. Their shaft axes also intersect at this point, forming an arbitrary non-straight angle between the shafts. The angle between the shafts can be anything except zero or 180 degrees. Bevel gears with equal numbers of teeth and shaft axes at 90 degrees are called miter gears.
+
+Spiral bevel gears
+
+
+Main article: Spiral bevel gear
+Spiral bevel gears can be manufactured as Gleason types (circular arc with non-constant tooth depth), Oerlikon and Curvex types (circular arc with constant tooth depth), Klingelnberg Cyclo-Palloid (Epicycloid with constant tooth depth) or Klingelnberg Palloid. Spiral bevel gears have the same advantages and disadvantages relative to their straight-cut cousins as helical gears do to spur gears. Straight bevel gears are generally used only at speeds below 5 m/s (1000 ft/min), or, for small gears, 1000 r.p.m.
+
+
+Note: 
+
+The cylindrical gear tooth profile corresponds to an involute, but the bevel gear tooth profile to an octoid. All traditional bevel gear generators (like Gleason, Klingelnberg, Heidenreich & Harbeck, WMW Modul) manufacture bevel gears with an octoidal tooth profile. IMPORTANT: For 5-axis milled bevel gear sets it is important to choose the same calculation / layout like the conventional manufacturing method. Simplified calculated bevel gears on the basis of an equivalent cylindrical gear in normal section with an involute tooth form show a deviant tooth form with reduced tooth strength by 10-28% without offset and 45% with offset [Diss. Hünecke, TU Dresden]. Furthermore, the "involute bevel gear sets" cause more noise.
+
+Hypoid gear
+
+Hypoid gears resemble spiral bevel gears except the shaft axes do not intersect. The pitch surfaces appear conical but, to compensate for the offset shaft, are in fact hyperboloids of revolution.Hypoid gears are almost always designed to operate with shafts at 90 degrees. Depending on which side the shaft is offset to, relative to the angling of the teeth, contact between hypoid gear teeth may be even smoother and more gradual than with spiral bevel gear teeth, but also have a sliding action along the meshing teeth as it rotates and therefore usually require some of the most viscous types of gear oil to avoid it being extruded from the mating tooth faces, the oil is normally designated HP (for hypoid) followed by a number denoting the viscosity. Also, the pinion can be designed with fewer teeth than a spiral bevel pinion, with the result that gear ratios of 60:1 and higher are feasible using a single set of hypoid gears.This style of gear is most common in motor vehicle drive trains, in concert with a differential. Whereas a regular (nonhypoid) ring-and-pinion gear set is suitable for many applications, it is not ideal for vehicle drive trains because it generates more noise and vibration than a hypoid does. Bringing hypoid gears to market for mass-production applications was an engineering improvement of the 1920s.
+
+Crown gear
+
+
+Crown gears or contrate gears are a particular form of bevel gear whose teeth project at right angles to the plane of the wheel; in their orientation the teeth resemble the points on a crown. A crown gear can only mesh accurately with another bevel gear, although crown gears are sometimes seen meshing with spur gears. A crown gear is also sometimes meshed with an escapement such as found in mechanical clocks.
+
+Worms resemble screws. A worm is meshed with a worm wheel, which looks similar to a spur gear.
+
+Worm-and-gear sets are a simple and compact way to achieve a high torque, low speed gear ratio. For example, helical gears are normally limited to gear ratios of less than 10:1 while worm-and-gear sets vary from 10:1 to 500:1.[22] A disadvantage is the potential for considerable sliding action, leading to low efficiency.[23]
+
+A worm gear is a species of helical gear, but its helix angle is usually somewhat large (close to 90 degrees) and its body is usually fairly long in the axial direction. These attributes give it screw like qualities. The distinction between a worm and a helical gear is that at least one tooth persists for a full rotation around the helix. If this occurs, it is a 'worm'; if not, it is a 'helical gear'. A worm may have as few as one tooth. If that tooth persists for several turns around the helix, the worm appears, superficially, to have more than one tooth, but what one in fact sees is the same tooth reappearing at intervals along the length of the worm. The usual screw nomenclature applies: a one-toothed worm is called single thread or single start; a worm with more than one tooth is called multiple thread or multiple start. The helix angle of a worm is not usually specified. Instead, the lead angle, which is equal to 90 degrees minus the helix angle, is given.
+
+Worm and gear set
+
+In a worm-and-gear set, the worm can always drive the gear. However, if the gear attempts to drive the worm, it may or may not succeed. Particularly if the lead angle is small, the gear's teeth may simply lock against the worm's teeth, because the force component circumferential to the worm is not sufficient to overcome friction. In traditional music boxes, however, the gear drives the worm, which has a large helix angle. This mesh drives the speed-limiter vanes which are mounted on the worm shaft.
+
+
+Worm-and-gear sets that do lock are called self locking, which can be used to advantage, as when it is desired to set the position of a mechanism by turning the worm and then have the mechanism hold that position. An example is the machine head found on some types of stringed instruments.
+
+If the gear in a worm-and-gear set is an ordinary helical gear only a single point of contact is achieved. If medium to high power transmission is desired, the tooth shape of the gear is modified to achieve more intimate contact by making both gears partially envelop each other. This is done by making both concave and joining them at a saddle point; this is called a cone-drive or "Double enveloping".
+
+Worm gears can be right or left-handed, following the long-established practice for screw threads.
 ## How does an Ultrasonic Distance Sensor work?
 
 The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how long it takes for the echo of the sound to reflect back. The sensor has 2 openings on its front. One opening transmits ultrasonic waves, (like a tiny speaker), the other receives them, (like a tiny microphone).
@@ -284,25 +337,24 @@ Time = the time between when an ultrasonic wave is transmitted and when it is re
 # COST
 components|price(in INR)
 ----------|-------------
-1 photocell(8mm)|15
+1 photocell(8mm)|14.50
 Battery|150
-Vibrating motor(6v)|110
+Vibrating motor(6v)|139.16
 1 resistor(based on performance)|40
 Sensors|350Wood products|400
-Metal products(robot arms,metal strainer for wings,dc dynamo,etc|1400
-electric devices(wireless mother board)||400
-Accessories for aesthetic appearance||300
-1 x Arduino Nano|320
-1 x 7805 5V Regulator|80
+Metal products(robot arms,metal strainer for wings,dc dynamo,etc|1600
+electric devices(wireless mother board)||800
+Accessories for aesthetic appearance||500
+1 x Arduino Nano|341
+1 x 7805 5V Regulator|99
 1 x HC-SR04 Ultrasonic Sensor (or Ping Sensor if you mod the code)|95
 2 x HS85 Type Servo (18G)|200
-2 x LiPoly 300mAH Lithium Battery|150
-1 x Wire Coat Hanger (for the legs)|100
-3 x No.4 10mm Self Tapping Screws|300
-50mm Double Sided Foam Tape|100
+2 x LiPoly 300mAH Lithium Battery|175
+1 x Wire Coat Hanger (for the legs)|299
+3 x No.4 10mm Self Tapping Screws|500
+50mm Double Sided Foam Tape|110
 200mm Thin Wire (to attach the legs to the servo horns)|40
-Various Connectors|70
-TOTAL|4270
+Various Connectors|100
  
 # information collected by various resources
 
