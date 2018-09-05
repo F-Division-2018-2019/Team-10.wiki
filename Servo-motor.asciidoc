@@ -1,1 +1,5 @@
 The Servo Motor is a commonly used motor for high technology devices in various industries like automation. This motor is a self-controlled electrical device, that switch part of a machine with high productivity and great accuracy. The o/p shaft of this motor can be stimulated to a specific angle. These motors are mainly used in different applications like home electronics, cars, toys, airplanes, etc. This article discusses what is a servo motor, working, types and its applications.
+
+Types of Servo Motor
+These motors are classified into different types based on their application like Brushless DC , AC , continuous rotation, linear and positional rotation, etc. Typical servo motors contain of three wires such as, power control and ground. The outline and dimension of these motors depend on their applications. The most common type of this motor is an RC servo motor used in interest applications like robotics due to their ease, reliability and affordability of control by microprocessors.
+ 
