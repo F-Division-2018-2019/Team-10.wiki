@@ -373,25 +373,26 @@ Time = the time between when an ultrasonic wave is transmitted and when it is re
 # COST
 components|price(in INR)
 ----------|-------------
-1 photocell(8mm)|14.50
+1 photocell(8mm)|15
 Battery|150
-Vibrating motor(6v)|139.16
+Vibrating motor(6v)|110
 1 resistor(based on performance)|40
 Sensors|350Wood products|400
-Metal products(robot arms,metal strainer for wings,dc dynamo,etc|1600
-electric devices(wireless mother board)||800
-Accessories for aesthetic appearance||500
-1 x Arduino Nano|341
-1 x 7805 5V Regulator|99
+Metal products(robot arms,metal strainer for wings,dc dynamo,etc|1200
+electric devices(wireless mother board)|400
+Accessories for aesthetic appearance|300
+1 x Arduino Nano|320
+1 x 7805 5V Regulator|80
 1 x HC-SR04 Ultrasonic Sensor (or Ping Sensor if you mod the code)|95
 2 x HS85 Type Servo (18G)|200
-2 x LiPoly 300mAH Lithium Battery|175
-1 x Wire Coat Hanger (for the legs)|299
-3 x No.4 10mm Self Tapping Screws|500
-50mm Double Sided Foam Tape|110
+2 x LiPoly 300mAH Lithium Battery|150
+1 x Wire Coat Hanger (for the legs)|100
+3 x No.4 10mm Self Tapping Screws|250
+50mm Double Sided Foam Tape|100
 200mm Thin Wire (to attach the legs to the servo horns)|40
-Various Connectors|100
- 
+Various Connectors|70
+TOTAL|4020
+
 # information collected by various resources
 
 Sl.no|Components or parts used|mechanism identified|links
@@ -411,19 +412,18 @@ Sl.no|Components or parts used|mechanism identified|links
 
 # REFERENCES
 [1];1.Miller, Paul (2006-07-08). "Apple sneaks new logic board into whining MacBook Pros". Engadget. Archived from the original on 2013-10-04. Retrieved 2013-10-02.
-figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
-[2];WIKIPEDIA
 
-[3] [4];WIKIPEDIA
+figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
 
 [5];Electronicsforu.com
 
-[6];[7];[8];Wikipedia
 [8];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm 
-[9]; arduino-info.wikispaces.com/Ultrasonic+Distance+Sensor 
-[9];zoogoly studies.com
 
-[10];CBSE information.12th standard
+[9]; arduino-info.wikispaces.com/Ultrasonic+Distance+Sensor 
+
+[9];zoogolystudies.com
+
+[10];NCERT information 12th GRADE
 
 figure 1.4[4]: https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161 
 
