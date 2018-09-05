@@ -24,3 +24,8 @@ Continuous Rotation Servo Motor
 
 
 This motor is quite correlated to the common positional rotation servo motor, but it can move in any direction indefinitely. As per the speed & direction of rotation, the control signal rather than set the static position of the servo is assumed.The range of potential commands causes the motor to rotate clockwise or anticlockwise as chosen, at varying speed, depending on the command signal. This kind of motor is used in a radar dish and it can be used as a drive motor on a mobile robot.
+
+Linear Servo Motor
+
+This motor is also similar the positional rotation servo motor, that is discussed above, but with an extra gears to alter the o/p from circular to back-and-forth. These motors are not simple to find, but sometimes you can find them at hobby stores where they are used as actuators in higher model airplanes.
+
