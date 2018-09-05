@@ -2,7 +2,7 @@
 # INTRODUCTION
 
 
-In the current world of technology,robotics is playing a vital role in redefining our life.Robotics is an interdisciplinary branch of engineering and science that includes mechanical engineering,electronics engineering, computer science engineering and others.Robotics has helped us to recreate a replica of existing life systems and study them a better way.Bug bot is a robo miniature of insects like cockroach,bees,mosquitoes, etc that helps to understand the characteristics of the bot.
+### In the current world of technology,robotics is playing a vital role in redefining our life.Robotics is an interdisciplinary branch of engineering and science that includes mechanical engineering,electronics engineering, computer science engineering and others.Robotics has helped us to recreate a replica of existing life systems and study them a better way.Bug bot is a robo miniature of insects like cockroach,bees,mosquitoes, etc that helps to understand the characteristics of the bot.
 
 
 
@@ -10,23 +10,23 @@ In the current world of technology,robotics is playing a vital role in redefinin
 
 
 
-# 1)USING A MOBILE VIBRATOR
+##  1)USING A MOBILE VIBRATOR
 ![](https://cdn.instructables.com/FWW/FW76/IZYGHYKB/FWWFW76IZYGHYKB.LARGE.jpg)
                 fig.(3.1)[1]  model made using mobile vibrator
 
-A mobile vibrator can be used to build a bug bot through which it can move around in a vibratory motion.It is made up of simple switch,button cells and wires. 
+### A mobile vibrator can be used to build a bug bot through which it can move around in a vibratory motion.It is made up of simple switch,button cells and wires. 
          
 
-# 2)using tooth brush
+##  2)using tooth brush
 ![](https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg)
                fig (3.2)[2] model made using waste tooth brush
-# 3)using waste bottle  cans
+##  3)using waste bottle  cans
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc)
                 fig  (3.3)[3] model made using bottle cans
-# 4)using dead cockroach 
+##  4)using dead cockroach 
 ![](https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg)
                 fig (3.4)[4] model made using dead cockroach
-# 5)using nano chips
+##  5)using nano chips
 ![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
                 fig (3.5)[5] model made using chips and circuits
 
@@ -43,7 +43,7 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
 # COMPONENTS USED IN BUG-BOT
 
 ## 1. Motherboard
- A motherboard (sometimes alternatively known as the mainboard, system board, baseboard, planar board or logic board,[1] or colloquially, a mobo) is the main printed circuit board (PCB) found in general purpose microcomputers and other expandable systems. It holds and allows communication between many of the crucial electronic components of a system, such as the central processing unit (CPU) and memory, and provides connectors for other peripherals. Unlike a backplane, a motherboard usually contains significant sub-systems such as the central processor, the chipset's input/output and memory controllers, interface connectors, and other components integrated for general purpose use and applications. Motherboard specifically refers to a PCB with expansion capability and as the name suggests, this board is often referred to as the "mother" of all components attached to it, which often include peripherals, interface cards, and daughtercards: sound cards, video cards, network cards, hard drives, or other forms of persistent storage; TV tuner cards, cards providing extra USB or FireWire slots and a variety of other custom components.
+###  A motherboard (sometimes alternatively known as the mainboard, system board, baseboard, planar board or logic board,[1] or colloquially, a mobo) is the main printed circuit board (PCB) found in general purpose microcomputers and other expandable systems. It holds and allows communication between many of the crucial electronic components of a system, such as the central processing unit (CPU) and memory, and provides connectors for other peripherals. Unlike a backplane, a motherboard usually contains significant sub-systems such as the central processor, the chipset's input/output and memory controllers, interface connectors, and other components integrated for general purpose use and applications. Motherboard specifically refers to a PCB with expansion capability and as the name suggests, this board is often referred to as the "mother" of all components attached to it, which often include peripherals, interface cards, and daughtercards: sound cards, video cards, network cards, hard drives, or other forms of persistent storage; TV tuner cards, cards providing extra USB or FireWire slots and a variety of other custom components.
 ![](https://cdn.arstechnica.net/wp-content/uploads/2016/01/core-i7-skylake-6700k-in-motherboard-640x427.jpg)
                                                  
          figure 1.1[1]
@@ -57,7 +57,7 @@ An Electric DC motor is a machine which converts electric energy into mechanical
 A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.[3]
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
         figure 1.3[3]
-# RESISTOR
+## RESISTOR
 Resistor is a part of circuit which opposes flow of current
 
 ![](https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161)
@@ -70,12 +70,12 @@ A photoelectric sensor, or photo eye, is an equipment used to discover the dista
 ![](https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161)
 
 figure 1.5[5]
-# VOLTAGE REGULATOR
+## VOLTAGE REGULATOR
 Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[5]
 
 ![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
                          figure 1.6[6] 
-# ARDUINO NANO
+##  ARDUINO NANO
 Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.[6] 
 
 ![](https://tse1.mm.bing.net/th?id=OIP.wv5Zak8b_r68BVNP6TXk9gHaF5&pid=15.1&P=0&w=207&h=166)
@@ -375,11 +375,47 @@ All cogs of each gear component of magnetic gears act as a constant magnet with 
 
 The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how long it takes for the echo of the sound to reflect back. The sensor has 2 openings on its front. One opening transmits ultrasonic waves, (like a tiny speaker), the other receives them, (like a tiny microphone).
 
-The speed of sound is approximately 341 meters (1100 feet) per second in air. The ultrasonic sensor uses this information along with the time difference between sending and receiving the sound pulse to determine the distance to an object. It uses the following mathematical equation:
+# DIFFERENT MECHANISM USED IN THE LOCOMOTION OF A BUG BOT
+## Design of six-legged walking insect robot with parallel mechanism
+### A six legged robot is a mechanical vehicle that walks on six legs. Since a robot can be statically stable on three or more legs, a six-legged robot has a great deal of flexibility in how it can move. If legs become disabled, the robot may still be able to walk. Furthermore, not all of the robot's legs are needed for stability; other legs are free to reach new foot placements or manipulate a payload. Six-legged robot is developed which uses a simple mechanism and can move and work with high efficiency. These are connected to each other through a 6-DOF mechanism. Thus, when the robot stands on three legs, or one leg-base is placed on the ground, the other leg-base can be used as a 6-DOF manipulator or active working platform. The output force, velocity, and movable range of various mechanisms for connecting the two leg-bases were compared and the results showed that good performance could be achieved with a serial-parallel hybrid mechanism consisting of three 6-DOF serial linked arms positioned with radial symmetry about the center of each leg-base, each composed of two active and four passive joints. Walking experiments with this robot confirm that this mechanism has satisfactory performance not only as a walking robot but also as an active walking platform.
 
-Distance = Time x Speed of Sound divided by 2
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Beetle_robot.jpg/330px-Beetle_robot.jpg)
 
-Time = the time between when an ultrasonic wave is transmitted and when it is received You divide this number by 2 because the sound wave has to travel to the object and back. Speed control methods of the various speed control motors
+
+https://www.youtube.com/watch?v=G_ZHQDgM_ak
+
+https://www.youtube.com/watch?v=yMyDZhVkDBI
+
+
+
+
+## Wheeled Locomotion 
+### The most popular locomotion mechanism in man made vehicles is wheeled locomotion; so it is not surprising that it is often used in robotics. Reasons for this are the easy mechanical implementation of the wheel, there is no need of balance control if the vehicle has at least three or in some case two wheels and wheeled locomotion is relatively power efficient, even at high speed . The problems of wheeled robots are different from the problems of legged robots, stability is not such a profoundly problem like it is in legged locomotion, but there are some others. The focus in wheeled robotics is on traction and stability in rough terrain, manoeuvrability and control.
+
+![](http://rovercompany.ru/Project/Finland/12.jpg)
+
+
+## Quadrupedal Locomotion
+### Legged robots have the potential to go where traditional robotic platforms that use wheels or treads cannot. This level of mobility is critical for robots that are developed to work as part of a human team or squad. Beyond just the mobility aspect, though, the robots must be capable of both maintaining pace with their human counterparts, and functioning for an extended period of time. If possible, these robots can then be used for countless tasks such as reconnaissance and load carrying, assisting their human team members as they go about their work.
+
+![](https://static1.squarespace.com/static/508aeee9e4b0660daf192355/t/5acd043570a6adaedba06e1b/1523385421819/llama.png?format=500w)
+
+## Tracked slip/skid locomotion 
+
+### Wheeled locomotion offers some disadvantages, especially in case of omnidirectional vehicles using spherical or Swedish wheels, in rough, loose terrain, due to the increasing rolling friction which causes power inefficiencies ; furthermore vehicles using wheels are just able to cross gaps that are smaller as the diameter of the vehicles wheels. In tracked slip/skid locomotion vehicles using tracks like a tank, one example of a robot using this concept is the Nanokhod robot  which probably will go to mars. A tracked vehicle is steered by moving the tracks with different speed in the same direction or in opposite direction. The use of tracks offers a much larger area of ground contact, so the vehicles traction on loose surface is much better than the traction of wheels, furthermore the vehicle is able to drive through rougher terrain than wheeled vehicles are (it is for example able to cross larger gaps). Due to the large contact patches, tracked vehicles usually change their direction by skidding, where a large part of the vehicle slides against the ground, so the vehicle needs a lot of space to change the orientation of the chassis. The skidding movement has some other disadvantages which are coupled with the steering method itself and the surface. When the surface is hard (for example a tarred road) the vehicle is not able to slide against it, this increases the friction during steering and with this the power consumption of the vehicle..
+
+![](https://www.tutorialspoint.com/artificial_intelligence/images/tracked_robot.jpg)
+
+## Walking wheelS
+### Legged robots are able to climb stairs and travel through rough terrain, but they offer some inefficiencies on flat surface and controlling the robots is difficult. Wheeled robots are very energy efficient on hard surface, even at high speed, but most of them are surely not able to climb stairs. One idea is a hybrid solution which combines the advantages of legged and wheeled locomotion. A robot which uses ‘walking wheels’ to locomote. Shrimp has six motorized wheels and is capable to climb barriers that are two times larger than its wheel diameter. Shrimp has a steering wheel in the front and rear and two wheels arranged in a bogie at each side. Steering is realized by synchronizing the steering of the front and rear wheel and speed difference of the bogie wheels. This steering method allows high precision manoeuvres with a minimal skid movement of the four bogie wheels. One of the most interesting features of shrimp is that it is able to overcome obstacles passively, that means that the robot has no sensors to detect an obstacle, the robot’s mechanical structure is able to adapt the profile of the terrain.
+
+![](https://www.researchgate.net/profile/Antonio_Gonzalez_Rodriguez/publication/221907929/figure/fig6/AS:305048354607104@1449740603033/ADAMS-model-of-the-hybrid-locomotion-robot-used-to-test-the-proposed-leg-design.png)
+
+
+
+
+
+### ### 
 
 # COST
 components|price(in INR)
