@@ -29,6 +29,17 @@ A mobile vibrator can be used to build a bug bot through which it can move aroun
 # 5)using nano chips
 ![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
                 fig (3.5)[5] model made using chips and circuits
+
+# DIY PROJECTS
+PROJECT NAME|LINK|
+------------|-----|
+how to make a mini robot bug|https://youtu.be/TFkUan5Uujs|
+how to simple mini bug bot with less components|https://youtu.be/jzJrXy5HVHw|
+DIY insect robot|https://youtu.be/_OU8r_qaQYY|
+bug bot with flying mechanism|https://youtu.be/W9jxEXN3DAg|
+easy to make bug bot robot(DIY project)|https://youtu.be/lx2AWY-00BE|
+basic roboroach|https://youtu.be/tMtim2yKsXU|
+
 # COMPONENTS USED IN BUG-BOT
 
 ## 1. Motherboard
