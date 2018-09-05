@@ -324,6 +324,42 @@ Worm-and-gear sets that do lock are called self locking, which can be used to ad
 If the gear in a worm-and-gear set is an ordinary helical gear only a single point of contact is achieved. If medium to high power transmission is desired, the tooth shape of the gear is modified to achieve more intimate contact by making both gears partially envelop each other. This is done by making both concave and joining them at a saddle point; this is called a cone-drive or "Double enveloping".
 
 Worm gears can be right or left-handed, following the long-established practice for screw threads.
+
+Non-circular gears
+
+Non-circular gears are designed for special purposes. While a regular gear is optimized to transmit torque to another engaged member with minimum noise and wear and maximum efficiency, a non-circular gear's main objective might be ratio variations, axle displacement oscillations and more. Common applications include textile machines, potentiometers and continuously variable transmissions.
+
+Rack and pinion gearing
+
+A rack is a toothed bar or rod that can be thought of as a sector gear with an infinitely large radius of curvature. Torque can be converted to linear force by meshing a rack with a pinion: the pinion turns; the rack moves in a straight line. Such a mechanism is used in automobiles to convert the rotation of the steering wheel into the left-to-right motion of the tie rod(s). Racks also feature in the theory of gear geometry, where, for instance, the tooth shape of an interchangeable set of gears may be specified for the rack, (infinite radius), and the tooth shapes for gears of particular actual radii are then derived from that. The rack and pinion gear type is employed in a rack railway
+
+
+Epicyclic gearing
+
+In epicyclic gearing one or more of the gear axes moves. Examples are sun and planet gearing (see below), cycloidal drive, and mechanical differentials.
+
+Sun (yellow) and planet (red) gearing
+
+
+Sun and planet gearing is a method of converting reciprocating motion into rotary motion that was used in steam engines. James Watt used it on his early steam engines to get around the patent on the crank, but it also provided the advantage of increasing the flywheel speed so Watt could use a lighter flywheel.
+
+In the illustration, the sun is yellow, the planet red, the reciprocating arm is blue, the flywheel is green and the driveshaft is gray.
+
+Harmonic gearing
+
+
+A harmonic gear or strain wave gear is a specialized gearing mechanism often used in industrial motion control, robotics and aerospace for its advantages over traditional gearing systems, including lack of backlash, compactness and high gear ratios.
+Cage gear
+
+A cage gear, also called a lantern gear or lantern pinion, has cylindrical rods for teeth, parallel to the axle and arranged in a circle around it, much as the bars on a round bird cage or lantern. The assembly is held together by disks at each end, into which the tooth rods and axle are set. Cage gears are more efficient than solid pinions,[citation needed] and dirt can fall through the rods rather than becoming trapped and increasing wear. They can be constructed with very simple tools as the teeth are not formed by cutting or milling, but rather by drilling holes and inserting rods.
+
+Magnetic gear
+
+Sometimes used in clocks, the cage gear should always be driven by a gearwheel, not used as the driver. The cage gear was not initially favoured by conservative clock makers. It became popular in turret clocks where dirty working conditions were most commonplace. Domestic American clock movements often used them.
+
+
+All cogs of each gear component of magnetic gears act as a constant magnet with periodic alternation of opposite magnetic poles on mating surfaces. Gear components are mounted with a backlash capability similar to other mechanical gearings. Although they cannot exert as much force as a traditional gear, such gears work without touching and so are immune to wear, have very low noise and can slip without damage making them very reliable.They can be used in configurations that are not possible for gears that must be physically touching and can operate with a non-metallic barrier completely separating the driving force from the load. The magnetic coupling can transmit force into a hermetically sealed enclosure without using a radial shaft seal, which may leak.
+
 ## How does an Ultrasonic Distance Sensor work?
 
 The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how long it takes for the echo of the sound to reflect back. The sensor has 2 openings on its front. One opening transmits ultrasonic waves, (like a tiny speaker), the other receives them, (like a tiny microphone).
