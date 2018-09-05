@@ -35,4 +35,9 @@ Servo Motor Working
 An exclusive design of this motor is suggested in controlling applications like the robotics. Basically, they are used to change the speed control at high torques and correct positioning. The required parts for this motor are highly developed controller and motor position sensor.These motors can be classified according the motor controlled by servomechanism.
 If a DC motor is controlled using this machine, then it is called as a DC servo motor. These motors are obtainable in power ratings from segment of a watt to 100 watts.The servo motor’s rotor is designed lengthier and smaller in width so that it has low inertia.
 
+Applications of Servo Motor
+
+
+The servo motor is a small and effective motor and it can be used in some serious applications like precise position control.The controlling of this motor can be done with a PWM (pulse width modulator) signal. The applications of these motors mainly include in industrial robotics, computers, toys, CD/DVD players, etc. These motors are widely used in some applications where a specific task is to be done regularly in an exact manner.
+
 
