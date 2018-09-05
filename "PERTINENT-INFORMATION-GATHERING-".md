@@ -87,6 +87,31 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 
 An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. [8].Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]     figure 1.9[9]
 
+# IR SENSORS 
+Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg )
+
+# IR Transmitter 
+Infrared Transmitter is a light emitting diode (LED) which emits infrared radiations. 
+Hence, they are called IR LED’s. Even though an IR LED looks like a normal LED, the radiation emitted by it is invisible to the human eye
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-LED.png )
+
+
+# IR Receiver 
+Infrared receivers are also called as infrared sensors as they detect the radiation from an IR transmitter. IR receivers come in the form of photodiodes and phototransistors. Infrared Photodiodes are different from normal photo diodes as they detect only infrared radiation
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-Receiver.jpg )
+
+# Principle of Working 
+The principle of an IR sensor working as an Object Detection Sensor can be explained using the following figure. An IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. 
+
+
+
+When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.
+
+
 # Antennae
 1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
 
