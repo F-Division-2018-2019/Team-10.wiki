@@ -14,6 +14,8 @@ Generally, this motor has a separate DC source in the winding and the armature w
 AC Servo Motor
 
 This motor includes encoder which is usedwith controllers for giving closed loop control and also feedback. This motor can be employed to high accuracy and also controlled exactly as required for the applications. Often these motors have advanced designs of easiness or better bearings and some simple designs also use higher voltages in order to achieve greater torque. AC motor applications, mainly involve in robotics, automation, CNC machinery,etc.
+
 Positional Rotation Servo Motor
+
 
 This is a most common type of motor and the o/p of the shaft rotates in about 180o. It comprises physical stops situated in the gear device to stop revolving outside limits to protect the rotation sensor. These common servomotors include in radio controlled cars, radio controlled water, toys, aircraft, robots, and many other applications.
