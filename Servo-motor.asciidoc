@@ -4,8 +4,7 @@ Types of Servo Motor
 
 These motors are classified into different types based on their application like Brushless DC , AC , continuous rotation, linear and positional rotation, etc. Typical servo motors contain of three wires such as, power control and ground. The outline and dimension of these motors depend on their applications. The most common type of this motor is an RC servo motor used in interest applications like robotics due to their ease, reliability and affordability of control by microprocessors.
  
-Types of Servo Motor
-These motors are classified into different types based on their application like Brushless DC , AC , continuous rotation, linear and positional rotation, etc. Typical servo motors contain of three wires such as, power control and ground. The outline and dimension of these motors depend on their applications. The most common type of this motor is an RC servo motor used in interest applications like robotics due to their ease, reliability and affordability of control by microprocessors.
+ 
  
 DC Servo Motor
 Generally, this motor has a separate DC source in the winding and the armature winding field. The control can be archived either by controlling the armature current or field current. Field control comprises some benefits over armature control. Similarly, armature control comprises some benefits over field control. Based on the uses the control should be functional to the DC servo motor. This motor offers very precise and also quickly react to start or stop commands due to the low armature inductive reactance. These motors are used in related equipment’s and computerized mathematically controlled machines.
