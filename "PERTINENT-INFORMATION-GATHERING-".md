@@ -246,6 +246,29 @@ Spur gear
 
 Spur gears or straight-cut gears are the simplest type of gear. They consist of a cylinder or disk with teeth projecting radially. Though the teeth are not straight-sided (but usually of special form to achieve a constant drive ratio, mainly involute but less commonly cycloidal), the edge of each tooth is straight and aligned parallel to the axis of rotation. These gears mesh together correctly only if fitted to parallel shafts. No axial thrust is created by the tooth loads. Spur gears are excellent at moderate speeds but tend to be noisy at high speeds
 
+Helical
+
+Helical or "dry fixed" gears offer a refinement over spur gears. The leading edges of the teeth are not parallel to the axis of rotation, but are set at an angle. Since the gear is curved, this angling makes the tooth shape a segment of a helix. Helical gears can be meshed in parallel or crossed orientations. The former refers to when the shafts are parallel to each other; this is the most common orientation. In the latter, the shafts are non-parallel, and in this configuration the gears are sometimes known as "skew gears.
+
+
+
+The angled teeth engage more gradually than do spur gear teeth, causing them to run more smoothly and quietly. With parallel helical gears, each pair of teeth first make contact at a single point at one side of the gear wheel; a moving curve of contact then grows gradually across the tooth face to a maximum, then recedes until the teeth break contact at a single point on the opposite side. In spur gears, teeth suddenly meet at a line contact across their entire width, causing stress and noise. Spur gears make a characteristic whine at high speeds. For this reason spur gears are used in low-speed applications and in situations where noise control is not a problem, and helical gears are used in high-speed applications, large power transmission, or where noise abatement is important.The speed is considered high when the pitch line velocity exceeds 25 m/s.
+
+
+A disadvantage of helical gears is a resultant thrust along the axis of the gear, which must be accommodated by appropriate thrust bearings, and a greater degree of sliding friction between the meshing teeth, often addressed with additives in the lubricant
+
+Skew gears
+
+For a "crossed" or "skew" configuration, the gears must have the same pressure angle and normal pitch; however, the helix angle and handedness can be different. The relationship between the two shafts is actually defined by the helix angle(s) of the two shafts and the handedness, as defined:
+
+
+{\displaystyle E=\beta _{1}+\beta _{2}} E=\beta _{1}+\beta _{2} for gears of the same handedness,
+{\displaystyle E=\beta _{1}-\beta _{2}} E=\beta _{1}-\beta _{2} for gears of opposite handedness,
+where {\displaystyle \beta } \beta  is the helix angle for the gear. The crossed configuration is less mechanically sound because there is only a point contact between the gears, whereas in the parallel configuration there is a line contact.
+
+
+Quite commonly, helical gears are used with the helix angle of one having the negative of the helix angle of the other; such a pair might also be referred to as having a right-handed helix and a left-handed helix of equal angles. The two equal but opposite angles add to zero: the angle between shafts is zero—that is, the shafts are parallel. Where the sum or the difference (as described in the equations above) is not zero, the shafts are crossed. For shafts crossed at right angles, the helix angles are of the same hand because they must add to 90 degrees. (This is the case with the gears in the illustration above: they mesh correctly in the crossed configuration: for the parallel configuration, one of the helix angles should be reversed. The gears illustrated cannot mesh with the shafts parallel.
+
 
 
 ## How does an Ultrasonic Distance Sensor work?
