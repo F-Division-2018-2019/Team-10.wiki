@@ -237,6 +237,10 @@ When two gears mesh, if one gear is bigger than the other, a mechanical advantag
 
 In transmissions with multiple gear ratios—such as bicycles, motorcycles, and cars—the term "gear" as in "first gear" refers to a gear ratio rather than an actual physical gear. The term describes similar devices, even when the gear ratio is continuous rather than discrete, or when the device does not actually contain gears, as in a continuously variable transmission.
 
+Internal gear
+
+An external gear is one with the teeth formed on the outer surface of a cylinder or cone. Conversely, an internal gear is one with the teeth formed on the inner surface of a cylinder or cone. For bevel gears, an internal gear is one with the pitch angle exceeding 90 degrees. Internal gears do not cause output shaft direction reversal
+
 
 
 
