@@ -10,4 +10,6 @@ DC Servo Motor
 
 Generally, this motor has a separate DC source in the winding and the armature winding field. The control can be archived either by controlling the armature current or field current. Field control comprises some benefits over armature control. Similarly, armature control comprises some benefits over field control. Based on the uses the control should be functional to the DC servo motor. This motor offers very precise and also quickly react to start or stop commands due to the low armature inductive reactance. These motors are used in related equipment’s and computerized mathematically controlled machines.
 
+AC Servo Motor
 
+This motor includes encoder which is usedwith controllers for giving closed loop control and also feedback. This motor can be employed to high accuracy and also controlled exactly as required for the applications. Often these motors have advanced designs of easiness or better bearings and some simple designs also use higher voltages in order to achieve greater torque. AC motor applications, mainly involve in robotics, automation, CNC machinery,etc.
