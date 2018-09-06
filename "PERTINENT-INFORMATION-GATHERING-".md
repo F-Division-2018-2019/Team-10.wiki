@@ -49,9 +49,7 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
          Figure 1.1[1]
 # DC MOTOR
 ### An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.[2]
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif/220px-Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
-
+![](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
         figure 1.2[2]
 ## LED
 ### A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated[3]. When a suitable current is applied to the leads,[4][5] electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.
@@ -292,7 +290,7 @@ When the IR transmitter emits radiation, it reaches the object and some of the r
 
 ### 8.This is used in Textile industries to control and knitting machines like spinning, weaving.
 
-### 9.This motor is used in automatic door opening and closing in public places like hospitals, theaters and supermarkets.
+### 9.This motor is used in automatic door opening and closing in public places like hospitals, theaters and supermarkets.[14]
 
 ##  Speed control methods of the various speed control motors
 
@@ -319,12 +317,12 @@ When the IR transmitter emits radiation, it reaches the object and some of the r
 
 ### The speed control method of our inverter units is divided into the two types: open-loop control that simply changes the speed and closed-loop control that reduces the speed variation with load changes of the motor.
 ### 1) Open-loop control
-a configuration of the open-loop control in a block diagram
+a configuration of the open-loop control in a block diagram[15]
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/open-loop-control.jpg)
 
 ## Relay
-### A relay is an electrically operated switch. Many relays use an electromagnet to mechanically operate a switch, but other operating principles are also used, such as solid-state relays. Relays are used where it is necessary to control a circuit by a separate low-power signal, or where several circuits must be controlled by one signal. The first relays were used in long distance telegraph circuits as amplifiers: they repeated the signal coming in from one circuit and re-transmitted it on another circuit. Relays were used extensively in telephone exchanges and early computers to perform logical operations.
+### A relay is an electrically operated switch. Many relays use an electromagnet to mechanically operate a switch, but other operating principles are also used, such as solid-state relays. Relays are used where it is necessary to control a circuit by a separate low-power signal, or where several circuits must be controlled by one signal. The first relays were used in long distance telegraph circuits as amplifiers: they repeated the signal coming in from one circuit and re-transmitted it on another circuit. Relays were used extensively in telephone exchanges and early computers to perform logical operations.[16]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/60/Latching_relay_bistable_permanent_magnet.jpg)
 
@@ -335,14 +333,15 @@ a configuration of the open-loop control in a block diagram
 
 ## Electromagnetic Relays
 
-### These relays are constructed with electrical, mechanical and magnetic components, and have operating coil and mechanical contacts. Therefore, when the coil gets activated by a  supply system, these mechanical contacts gets opened or closed. The 
-MECHANISM.
+### These relays are constructed with electrical, mechanical and magnetic components, and have operating coil and mechanical contacts. Therefore, when the coil gets activated by a  supply system, these mechanical contacts gets opened or closed.[17]
+ 
+## MECHANISM.
 These relays can work with both AC and DC supply and attract a metal bar or a piece of metal when power is supplied to the coil. This can be a plunger being drawn towards the solenoid or an armature being attracted towards the poles of an electromagnet as shown in the figure. These relays don’t have any time delays so these are used for instantaneous operation.
 ![](https://c1.staticflickr.com/4/3698/13462977243_d480e5440a.jpg)
 
 ## Solid State Relays
 
-### Solid State uses solid state components to perform the switching operation without moving any parts. Since the control energy required is much lower compared with the output power to be controlled by this relay that results the power gain higher when compared to the electromagnetic relays. These are of different types: reed relay coupled SSR, transformer coupled SSR, photo-coupled SSR, and so on.
+### Solid State uses solid state components to perform the switching operation without moving any parts. Since the control energy required is much lower compared with the output power to be controlled by this relay that results the power gain higher when compared to the electromagnetic relays. These are of different types: reed relay coupled SSR, transformer coupled SSR, photo-coupled SSR, and so on.[18]
 
 ## Hybrid Relay
 
@@ -354,7 +353,7 @@ These relays can work with both AC and DC supply and attract a metal bar or a pi
 
 ## Reed Relay
 
-### Reed Relays consist of a pair of magnetic strips (also called as reed) that is sealed within a glass tube. This reed acts as both an armature and a contact blade.  The magnetic field applied to the coil is wrapped around this tube that makes these reeds move so that switching operation is performed.
+### Reed Relays consist of a pair of magnetic strips (also called as reed) that is sealed within a glass tube. This reed acts as both an armature and a contact blade.  The magnetic field applied to the coil is wrapped around this tube that makes these reeds move so that switching operation is performed.[19]
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Reedrelay.jpg)
 
 ## APPLICAIONS OF RELAY
@@ -367,7 +366,7 @@ These relays can work with both AC and DC supply and attract a metal bar or a pi
 
 ### 4.Power source of circuit
 
-### 5.PC board design
+### 5.PC board design[20]
 
 ## GEAR
 
@@ -546,14 +545,29 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 
 [12]; https://www.electronicshub.org/ir-sensor/
 
-[8];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm 
+[13];
 
-[9]; arduino-info.wikispaces.com/Ultrasonic+Distance+Sensor 
+[14];
 
-[9];zoogolystudies.com
+[15];
 
-[10];NCERT information 12th GRADE
-IMAGES:
+[16];Sinclair, Ian R. (2001), Sensors and Transducers (3rd ed.), Elsevier, p. 262, ISBN 978-0-7506-4932-2
+
+[17];Flicar.com
+
+[18];{{Information |Description=반도체 릴레이 |Source=en:Image:Solid state relay.jpg|Date=2005년 9월 11일 |Author=en:User:Mike1024 |Permission= |other_versions= }
+
+[19];reed relay and reed switches
+
+
+
+[20];AUTOMATION CONTOLS
+
+[21];
+
+[22];
+
+## IMEGES
 figure 1.4[4]: https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161 
 
 figure 1.5[5]:https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161 
