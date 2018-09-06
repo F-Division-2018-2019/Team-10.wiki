@@ -12,23 +12,23 @@
 
 ##  1)USING A MOBILE VIBRATOR
 ![](https://cdn.instructables.com/FWW/FW76/IZYGHYKB/FWWFW76IZYGHYKB.LARGE.jpg)
-                fig.(3.1)[1]  model made using mobile vibrator
+                Fig.(1.1)[23]  model made using mobile vibrator
 
 ### A mobile vibrator can be used to build a bug bot through which it can move around in a vibratory motion.It is made up of simple switch,button cells and wires. 
          
 
 ##  2)using tooth brush
 ![](https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg)
-               fig (3.2)[2] model made using waste tooth brush
+               Fig (1.2)[24] model made using waste tooth brush
 ##  3)using waste bottle  cans
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc)
-                fig  (3.3)[3] model made using bottle cans
+                fig  (1.3)[25] model made using bottle cans
 ##  4)using dead cockroach 
 ![](https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg)
-                fig (3.4)[4] model made using dead cockroach
+                fig (1.4)[26] model made using dead cockroach
 ##  5)using nano chips
 ![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
-                fig (3.5)[5] model made using chips and circuits
+                fig (1.5)[27] model made using chips and circuits
 
 # DIY PROJECTS
 PROJECT NAME|LINK|
@@ -45,40 +45,40 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
 ## 1. Motherboard
 ###  A motherboard (sometimes alternatively known as the mainboard, system board, baseboard, planar board or logic board,[1] or colloquially, a mobo) is the main printed circuit board (PCB) found in general purpose microcomputers and other expandable systems. It holds and allows communication between many of the crucial electronic components of a system, such as the central processing unit (CPU) and memory, and provides connectors for other peripherals. Unlike a backplane, a motherboard usually contains significant sub-systems such as the central processor, the chipset's input/output and memory controllers, interface connectors, and other components integrated for general purpose use and applications. Motherboard specifically refers to a PCB with expansion capability and as the name suggests, this board is often referred to as the "mother" of all components attached to it, which often include peripherals, interface cards, and daughtercards: sound cards, video cards, network cards, hard drives, or other forms of persistent storage; TV tuner cards, cards providing extra USB or FireWire slots and a variety of other custom components.
 ![](https://cdn.arstechnica.net/wp-content/uploads/2016/01/core-i7-skylake-6700k-in-motherboard-640x427.jpg)
-                                                 
-         Figure 1.1[1]
+                                       Fig.(1.5) MOTHER BOARD[28]
+         
 # DC MOTOR
 ### An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.[2]
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
-        figure 1.2[2]
+        Fig.1.5[29] DC MOTOR
 ## LED
 ### A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated[3]. When a suitable current is applied to the leads,[4][5] electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
-        figure 1.3[3]
+        Fig. 1.6[30] LED
 ## RESISTOR
 ### Resistor is a part of circuit which opposes flow of current.It  is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161)
                
-                                figure1.4[4]
+                                Fig.1.7[31] RESISTOR
 ##  Photo sensors
 
 ### A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused).[6]
 
 ![](https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161)
 
-figure 1.5[5]
+Fig 1.8[32] PHOTO SENSORS
 ## VOLTAGE REGULATOR
 ### Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[7]
 
 ![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
-                         figure 1.6[6] 
+                         Fig.1.9[33] VOLTAGE REGULATOR
 ##  ARDUINO NANO
 ### Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL), permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.
 
 ![](https://tse1.mm.bing.net/th?id=OIP.wv5Zak8b_r68BVNP6TXk9gHaF5&pid=15.1&P=0&w=207&h=166)
 
-                        figure 1.7[7]
+                        Fig.2.1[34] ARDUINO NANO
 
 ## List of Arduino boards and compatible systems
 
