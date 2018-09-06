@@ -46,7 +46,7 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
 ###  A motherboard (sometimes alternatively known as the mainboard, system board, baseboard, planar board or logic board,[1] or colloquially, a mobo) is the main printed circuit board (PCB) found in general purpose microcomputers and other expandable systems. It holds and allows communication between many of the crucial electronic components of a system, such as the central processing unit (CPU) and memory, and provides connectors for other peripherals. Unlike a backplane, a motherboard usually contains significant sub-systems such as the central processor, the chipset's input/output and memory controllers, interface connectors, and other components integrated for general purpose use and applications. Motherboard specifically refers to a PCB with expansion capability and as the name suggests, this board is often referred to as the "mother" of all components attached to it, which often include peripherals, interface cards, and daughtercards: sound cards, video cards, network cards, hard drives, or other forms of persistent storage; TV tuner cards, cards providing extra USB or FireWire slots and a variety of other custom components.
 ![](https://cdn.arstechnica.net/wp-content/uploads/2016/01/core-i7-skylake-6700k-in-motherboard-640x427.jpg)
                                                  
-         figure 1.1[1]
+         Figure 1.1[1]
 # DC MOTOR
 ### An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.[2]
 
@@ -82,123 +82,99 @@ figure 1.5[5]
 
                         figure 1.7[7]
 
-List of Arduino boards and compatible systems
+## List of Arduino boards and compatible systems
 
-non-exhaustive list of Arduino boards and compatible systems. It lists boards in these categories: Released under the official Arduino name Arduino "shield" compatible
+### Non-exhaustive list of Arduino boards and compatible systems. It lists boards in these categories: Released under the official Arduino name Arduino "shield" compatible
 136 KB (4,176 words) 
 
-Arduino Uno
+## Arduino Uno
 
 
-The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The
+### The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The
 12 KB (1,548 words) 
 
-Microbridge (section Arduino hardware support)
+## Microbridge (section Arduino hardware support)
 
 
-S II LG Eve (GW620) The following Arduino models are supported: Arduino Uno Arduino Decimila Arduino Mega Arduino Duemelonove Free software portal Android
+### S II LG Eve (GW620) The following Arduino models are supported: Arduino Uno Arduino Decimila Arduino Mega Arduino Duemelonove Free software portal Android
 3 KB (210 words) 
 
-NodeMCU (section ESP8266 Arduino Core)
+## NodeMCU (section ESP8266 Arduino Core)
 
-their needs. As Arduino.cc began developing new MCU boards based on non-AVR processors like the ARM/SAM MCU and used in the Arduino Due, they need
+### Their needs. As Arduino.cc began developing new MCU boards based on non-AVR processors like the ARM/SAM MCU and used in the Arduino Due, they need
 
 11 KB (1,178 words) 
 
-Processing (programming language) (section Wiring, Arduino, and Fritzing)
+## Processing (programming language) (section Wiring, Arduino, and Fritzing)
 
-language and IDE were the precursor to numerous other projects, notably Arduino, Wiring and P5.js. The project was initiated in 2001 by Ryan Hopkins
+### Language and IDE were the precursor to numerous other projects, notably Arduino, Wiring and P5.js. The project was initiated in 2001 by Ryan Hopkins
 
 20 KB (1,775 words)
 
-Intel Quark
+## Intel Quark
 
-Intel Galileo developer microcontroller board. However, in 2016 Arduino released the Arduino 101 board that includes an Intel Quark SoCThe CPU instruction
+### Intel Galileo developer microcontroller board. However, in 2016 Arduino released the Arduino 101 board that includes an Intel Quark SoCThe CPU instruction
 
 10 KB (696 words) 
 
-ATmega328
+## ATmega328
 
-implementation of this chip is on the popular Arduino development platform, namely the Arduino Uno and Arduino Nano models. Reliability qualification
+### Implementation of this chip is on the popular Arduino development platform, namely the Arduino Uno and Arduino Nano models. Reliability qualification
 
 7 KB (470 words)
 
-Intel Galileo (category Arduino)
+## Intel Galileo (category Arduino)
 
-Intel Galileo is the first in a line of Arduino-certified development boards based on Intel x86 architecture and is designed for the maker and education
+### Intel Galileo is the first in a line of Arduino-certified development boards based on Intel x86 architecture and is designed for the maker and education
 
 15 KB (1,506 words)
 
-Electret microphone (section Types)
+## Electret microphone (section Types)
 
-Paper Apply Electret Microphones to Voice Input Designs App Note Electret Microphone Amplifier Circuit with Arduino code and tutorial Stetron schematic
+### Paper Apply Electret Microphones to Voice Input Designs App Note Electret Microphone Amplifier Circuit with Arduino code and tutorial Stetron schematic
 
 5 KB (570 words) 
 
-ESP8266
+## ESP8266
 
-firmware. Arduino – A C++-based firmware. With this core, the ESP8266 CPU and its Wi-Fi components can be programmed like any other Arduino device. The
+### Firmware. Arduino – A C++-based firmware. With this core, the ESP8266 CPU and its Wi-Fi components can be programmed like any other Arduino device. The
 
 26 KB (1,689 words)
 
-Comparison of single-board microcontrollers (category Arduino)
+## Comparison of single-board microcontrollers (category Arduino)
 
-arduino.cc/2013/08/21/updating-about-arduino-yun-and-arduino-robot/ "Arduino - ArduinoBoardLeonardo". Arduino.cc. Retrieved 2013-01-23.  "Arduino
+### Arduino.cc/2013/08/21/updating-about-arduino-yun-and-arduino-robot/ "Arduino - ArduinoBoardLeonardo". Arduino.cc. Retrieved 2013-01-23.  "Arduino
 
 131 KB (3,590 words) 
 
-XOD (programming language) (category Arduino)
+## XOD (programming language) (category Arduino)
 
-microcontrollers started in 2016. As a supported platform XOD started with Arduino boards compatibility and Raspberry PI. The basic elements of XOD programming
+### Microcontrollers started in 2016. As a supported platform XOD started with Arduino boards compatibility and Raspberry PI. The basic elements of XOD programming
 
 3 KB (250 words) 
 
-Makeblock (category Arduino)
+## Makeblock (category Arduino)
 
-Chinese technology company headquartered in Shenzhen, China, that develops Arduino based Hardware, Robotics Hardware, and Scratch based Software, providing
+### Chinese technology company headquartered in Shenzhen, China, that develops Arduino based Hardware, Robotics Hardware, and Scratch based Software, providing
 
 17 KB (1,650 words) 
 
-Open-source hardware
+## Open-source hardware
 
-robotic arm “production line” mass spectrometry assay guided by multiple Arduino-type microcontrollers. Sensors and Actuators B: Chemical 239, p. 608-616.
-
-43 KB (4,642 words) 
-Open-source hardware
-
-robotic arm “production line” mass spectrometry assay guided by multiple Arduino-type microcontrollers. Sensors and Actuators B: Chemical 239, p. 608-616.
+### Robotic arm “production line” mass spectrometry assay guided by multiple Arduino-type microcontrollers. Sensors and Actuators B: Chemical 239, p. 608-616.
 
 43 KB (4,642 words) 
+## Open-source hardware
 
-Scan tool (automotive)
+### Robotic arm “production line” mass spectrometry assay guided by multiple Arduino-type microcontrollers. Sensors and Actuators B: Chemical 239, p. 608-616.
 
-integrated circuit inside scan tools OBDuino onboard computer made with Arduino that has the scan tool functions Data link connector (automotive) standard
+43 KB (4,642 words) 
+
+## Scan tool (automotive)
+
+### Integrated circuit inside scan tools OBDuino onboard computer made with Arduino that has the scan tool functions Data link connector (automotive) standard
 
 2 KB (229 words)
-Open-source robotics
-
-robotics. Works with Arduino (as Arduino Mega). Amarino, a toolkit, basically consisting of an Android application and an Arduino library. NXJ An open-source
-
-25 KB (1,708 words) 
-
-ESP32
-
-platforms, and environments used for ESP32 programming: Arduino IDE with the ESP32 Arduino Core Espressif IoT Development Framework – Official Espressif
-
-27 KB (1,252 words)
-
-ArduSat
-
-ArduSat is an Arduino based Nanosatellite, based on the CubeSat standard. It contains a set of Arduino boards and sensors. The general public will be allowed
-
-12 KB (358 words)
-
-Wiring (development platform) (section Arduino and Fritzing)
-
-project in MIT. Wiring and Processing have spawned another project, Arduino, which uses the Processing IDE, with a simplified version of the C++ language
-
-7 KB (763 words)
-
  # Batteries
 ### An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars.[7] 
 ##  lithium ion  battery
