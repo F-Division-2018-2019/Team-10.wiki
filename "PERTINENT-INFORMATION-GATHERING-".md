@@ -76,7 +76,7 @@ figure 1.5[5]
 ![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
                          figure 1.6[6] 
 ##  ARDUINO NANO
-### Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.[6] 
+### Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL), permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.
 
 ![](https://tse1.mm.bing.net/th?id=OIP.wv5Zak8b_r68BVNP6TXk9gHaF5&pid=15.1&P=0&w=207&h=166)
 
@@ -190,22 +190,22 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 
 ![](https://www.inventelectronics.com/wp-content/uploads/2017/03/hcsr04-ultrasonic-sensor.jpg)
 
-### An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. [8].Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]     figure 1.9[9]
+### An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. .Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]     figure 1.9[9]
 
 ## IR SENSORS 
-### Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
+### Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.[10]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg )
 
 ## IR Transmitter 
 ### Infrared Transmitter is a light emitting diode (LED) which emits infrared radiations. 
-Hence, they are called IR LED’s. Even though an IR LED looks like a normal LED, the radiation emitted by it is invisible to the human eye
+Hence, they are called IR LED’s. Even though an IR LED looks like a normal LED, the radiation emitted by it is invisible to the human eye[11]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-LED.png )
 
 
 ## IR Receiver 
-### Infrared receivers are also called as infrared sensors as they detect the radiation from an IR transmitter. IR receivers come in the form of photodiodes and phototransistors. Infrared Photodiodes are different from normal photo diodes as they detect only infrared radiation
+### Infrared receivers are also called as infrared sensors as they detect the radiation from an IR transmitter. IR receivers come in the form of photodiodes and phototransistors. Infrared Photodiodes are different from normal photo diodes as they detect only infrared radiation[12]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-Receiver.jpg )
 
@@ -220,7 +220,7 @@ When the IR transmitter emits radiation, it reaches the object and some of the r
 ##  Antennae
 ### 1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
 
-### 2.Zoology. one of the jointed, movable, sensory appendages occurring in pairs on the heads of insects and most other arthropods[9]
+### 2.Zoology. one of the jointed, movable, sensory appendages occurring in pairs on the heads of insects and most other arthropods[13]
 
 
 ##  wings
@@ -535,6 +535,16 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 [6]; http://info.bannersalesforce.com/xpedio/groups/public/documents/literature/pr_p1_t1_e.pdf.pdf Types of Optical Sensors, Banner Engineering Corporation 
 
 [7];Electronicsforu.com
+
+[8];"Arduino - Introduction". arduino.cc
+
+[9];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm
+
+[10];https://www.electronicshub.org/ir-sensor/ 
+
+[11]; https://www.electronicshub.org/ir-sensor/
+
+[12]; https://www.electronicshub.org/ir-sensor/
 
 [8];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm 
 
