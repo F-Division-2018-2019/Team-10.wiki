@@ -515,7 +515,7 @@ Herman, Stephen. Industrial Motor Control. 6th ed. Delmar, Cengage Learning, 201
 
 [4] Daniel Gomez, FAE Avnet. "TI LED Lighting Solution Overview" (PDF). Texas Microsystems. p. 4. 
 
-[5]Steiger, S.; Veprek, R. G.; Witzigmann, B. (September 2009). tdkp/AQUA: Unified modelling of electroluminescence in nanostructures. 2009 9th International Conference on Numerical Simulation of Optoelectronic Devices. pp. 73–74. 
+[5]Steiger, S.; Veprek, R. G.; Witzigmann, B. (September 2009). tdkp/AQUA: Unified modelling of electroluminescence in nanostructures. 2009 9th International Conference on Numerical Simulation of Optoelectronic Devices. pp. 73–74. http
 figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
  
 [6]; http://info.bannersalesforce.com/xpedio/groups/public/documents/literature/pr_p1_t1_e.pdf.pdf Types of Optical Sensors, Banner Engineering Corporation 
@@ -532,7 +532,7 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 
 [12]; https://www.electronicshub.org/ir-sensor/
 
-[13];
+[13];https://www.zoology.com/
 
 [14];https://www.edgefx.in/servo-motor-types-and-working-principle/
 
