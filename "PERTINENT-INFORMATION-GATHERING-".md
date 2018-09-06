@@ -83,96 +83,82 @@ figure 1.5[5]
 ## List of Arduino boards and compatible systems
 
 ### Non-exhaustive list of Arduino boards and compatible systems. It lists boards in these categories: Released under the official Arduino name Arduino "shield" compatible
-136 KB (4,176 words) 
+
 
 ## Arduino Uno
 
 
-### The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The
-12 KB (1,548 words) 
+### The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc.
 
 ## Microbridge (section Arduino hardware support)
 
 
 ### S II LG Eve (GW620) The following Arduino models are supported: Arduino Uno Arduino Decimila Arduino Mega Arduino Duemelonove Free software portal Android
-3 KB (210 words) 
+
 
 ## NodeMCU (section ESP8266 Arduino Core)
 
-### Their needs. As Arduino.cc began developing new MCU boards based on non-AVR processors like the ARM/SAM MCU and used in the Arduino Due, they need
-
-11 KB (1,178 words) 
+### Their needs. As Arduino.cc began developing new MCU boards based on non-AVR processors like the ARM/SAM MCU and used in the Arduino  
 
 ## Processing (programming language) (section Wiring, Arduino, and Fritzing)
 
 ### Language and IDE were the precursor to numerous other projects, notably Arduino, Wiring and P5.js. The project was initiated in 2001 by Ryan Hopkins
 
-20 KB (1,775 words)
 
 ## Intel Quark
 
 ### Intel Galileo developer microcontroller board. However, in 2016 Arduino released the Arduino 101 board that includes an Intel Quark SoCThe CPU instruction
 
-10 KB (696 words) 
 
 ## ATmega328
 
 ### Implementation of this chip is on the popular Arduino development platform, namely the Arduino Uno and Arduino Nano models. Reliability qualification
 
-7 KB (470 words)
 
 ## Intel Galileo (category Arduino)
 
 ### Intel Galileo is the first in a line of Arduino-certified development boards based on Intel x86 architecture and is designed for the maker and education
 
-15 KB (1,506 words)
 
 ## Electret microphone (section Types)
 
 ### Paper Apply Electret Microphones to Voice Input Designs App Note Electret Microphone Amplifier Circuit with Arduino code and tutorial Stetron schematic
 
-5 KB (570 words) 
 
 ## ESP8266
 
-### Firmware. Arduino – A C++-based firmware. With this core, the ESP8266 CPU and its Wi-Fi components can be programmed like any other Arduino device. The
-
-26 KB (1,689 words)
+### Firmware. Arduino – A C++-based firmware. With this core, the ESP8266 CPU and its Wi-Fi components can be programmed like any other Arduino device. 
 
 ## Comparison of single-board microcontrollers (category Arduino)
 
-### Arduino.cc/2013/08/21/updating-about-arduino-yun-and-arduino-robot/ "Arduino - ArduinoBoardLeonardo". Arduino.cc. Retrieved 2013-01-23.  "Arduino
-
-131 KB (3,590 words) 
+### Arduino.cc/2013/08/21/updating-about-arduino-yun-and-arduino-robot/ "Arduino - ArduinoBoardLeonardo". Arduino.cc. Retrieved 2013-01-23. 
 
 ## XOD (programming language) (category Arduino)
 
 ### Microcontrollers started in 2016. As a supported platform XOD started with Arduino boards compatibility and Raspberry PI. The basic elements of XOD programming
 
-3 KB (250 words) 
+
 
 ## Makeblock (category Arduino)
 
 ### Chinese technology company headquartered in Shenzhen, China, that develops Arduino based Hardware, Robotics Hardware, and Scratch based Software, providing
 
-17 KB (1,650 words) 
+
 
 ## Open-source hardware
 
 ### Robotic arm “production line” mass spectrometry assay guided by multiple Arduino-type microcontrollers. Sensors and Actuators B: Chemical 239, p. 608-616.
 
-43 KB (4,642 words) 
 ## Open-source hardware
 
 ### Robotic arm “production line” mass spectrometry assay guided by multiple Arduino-type microcontrollers. Sensors and Actuators B: Chemical 239, p. 608-616.
 
-43 KB (4,642 words) 
 
 ## Scan tool (automotive)
 
 ### Integrated circuit inside scan tools OBDuino onboard computer made with Arduino that has the scan tool functions Data link connector (automotive) standard
 
-2 KB (229 words)
+
  # Batteries
 ### An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars.[7] 
 ##  lithium ion  battery
@@ -188,7 +174,7 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 
 ![](https://www.inventelectronics.com/wp-content/uploads/2017/03/hcsr04-ultrasonic-sensor.jpg)
 
-### An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. .Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]     figure 1.9[9]
+### An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. .Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]   
 
 ## IR SENSORS 
 ### Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.[10]
@@ -484,7 +470,8 @@ components|price(in INR)
 Battery|150
 Vibrating motor(6v)|110
 1 resistor(based on performance)|40
-Sensors|350Wood products|400
+Sensors|350
+Wood products|400
 Metal products(robot arms,metal strainer for wings,dc dynamo,etc|1200
 electric devices(wireless mother board)|400
 Accessories for aesthetic appearance|300
@@ -547,7 +534,7 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 
 [13];
 
-[14];
+[14];https://www.edgefx.in/servo-motor-types-and-working-principle/
 
 [15];
 
