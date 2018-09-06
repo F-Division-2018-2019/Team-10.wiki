@@ -619,19 +619,33 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 
 [44]https://www.amazon.com/900-00008-Parallax-Continuous-Rotation-Response/dp/B00B886KSE
 
-[45]
+[45]nipponpulse.http://www.nipponpulse.com/products/overview/linear-shaft-servomotors
 
-[46]
+[46]ORIENTAL MOTOR.https://www.orientalmotor.com/brushless-dc-motors-gear-motors/technology/speed-control-methods-of-speed-control-motors.html
 
-[47]
+[47]ORIENTAL MOTOR.https://www.orientalmotor.com/brushless-dc-motors-gear-motors/technology/speed-control-methods-of-speed-control-motors.html
 
-[48]
+[48]ORIENTAL MOTOR.https://www.orientalmotor.com/brushless-dc-motors-gear-motors/technology/speed-control-methods-of-speed-control-motors.html
 
-[49]
+[49]https://www.orientalmotor.com/brushless-dc-motors-gear-motors/technology/speed-control-methods-of-speed-control-motors.html
 
-[50]
+[50]File:Latching relay bistable permanent magnet.https://commons.wikimedia.org/wiki/File:Latching_relay_bistable_permanent_magnet.jpg
 
 [51]
+
+[52]
+
+[53]
+
+[54]
+
+[55]
+
+[56]
+
+[57]
+
+
 
 
 ## IMAGES
