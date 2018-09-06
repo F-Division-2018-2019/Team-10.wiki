@@ -598,9 +598,40 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 
 [34]PROBOTS.Arduino Nano V3 Atmega328 CH340 IC 5V Board with Cable.https://probots.co.in/index.php?main_page=product_info&products_id=804
 
-[35]
+[35]SPARKFUN(2003).https://www.sparkfun.com/products/13813
 
-[36]
+[36]Global sources.http://naccon.manufacturer.globalsources.com/si/6008825638482/pdtl/Dry-cell-battery/1159472668/Dry-Cell-Batteries.htm
+
+[37](https://w,ww.inventelectronics.com/wp-content/uploads/2017/03/hcsr04-ultrasonic-sensor.jpg
+
+
+[38]https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg
+
+[39]ELECTRONICS HUB.(2018).https://www.electronicshub.org/ir-sensor/
+
+[40]ELECTRONICS HUB.(2018).https://www.electronicshub.org/ir-sensor/
+
+[41]INVERTER DRIVE.https://inverterdrive.com/group/Servo-Motors-DC/RS440GR1000-Servo-Motor-Parvex-ABB-Alsthom-GEC-BBC/
+
+[42]ATO.https://www.ato.com/7-5-kw-ac-servo-motor-380v-96-nm-1500-rpm
+
+[43]Spark fun.https://www.sparkfun.com/products/9347
+
+[44]https://www.amazon.com/900-00008-Parallax-Continuous-Rotation-Response/dp/B00B886KSE
+
+[45]
+
+[46]
+
+[47]
+
+[48]
+
+[49]
+
+[50]
+
+[51]
 
 
 ## IMAGES
