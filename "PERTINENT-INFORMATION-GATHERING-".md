@@ -415,6 +415,7 @@ Sl.no|Components or parts used|mechanism identified|links
 2|sensors|detects the light and causes movement accordingly|https://youtu.be/77-WYOCLME8|
 3|motherboard and programs|bug-bot can be controlled through computer application|https://youtu.be/nss6FjgsOYw|
 
+
 # SOURCES OF INFORMATION
 |Sl.No|Source of information|
 |-----|----------------------|
