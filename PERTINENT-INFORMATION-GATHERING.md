@@ -631,17 +631,17 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 
 [50]File:Latching relay bistable permanent magnet.https://commons.wikimedia.org/wiki/File:Latching_relay_bistable_permanent_magnet.jpg
 
-[51]
+[51]https://www.flickr.com/photos/explainthatstuff/13462977243
 
-[52]
+[52]File:Reedrelay.https://commons.wikimedia.org/wiki/File:Reedrelay.jpg
 
 [53]
 
-[54]
+[54]http://rovercompany.ru/Project/Finland/walking.html
 
 [55]
 
-[56]
+[56]tutorials.point.https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_robotics.htm
 
 [57]
 
