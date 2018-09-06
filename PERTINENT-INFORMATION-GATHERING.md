@@ -301,7 +301,7 @@ b. Something likened to this sensory appendage, as in function or form:
 
 
 ##  Simple Voltage Control
-### Available voltage control methods include control by a transformer or by phase control. when voltage is controlled by using a transformer. This method is not so easy to do with an AC speed control motor. Alternately, the AC voltage can be adjusted by setting the ON/OFF time of every half cycle of the AC voltage (50 or 60Hz) applied to the motor using a switching element (thyristor or triac) that can directly turn on and off the AC voltage as shown Fig. 7 and Fig. 8. Speed control is obtained by the phase control method by controlling the r.m.s. value of the AC voltage.
+### Available voltage control methods include control by a transformer or by phase control. when voltage is controlled by using a transformer. This method is not so easy to do with an AC speed control motor. Alternately, the AC voltage can be adjusted by setting the ON/OFF time of every half cycle of the AC voltage (50 or 60Hz) applied to the motor using a switching element (thyristor or triac) that can directly turn on and off the AC voltage. Speed control is obtained by the phase control method by controlling the r.m.s. value of the AC voltage.
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/voltage-change-by-transformer.jpg)
                         Fig.(26) wave form of simple voltage control [48]
