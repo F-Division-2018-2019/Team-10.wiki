@@ -572,8 +572,37 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
 [20];AUTOMATION CONTOLS
 
 [21][22]
-[23]:
-https://en.m.wikipedia.org/wiki/Gear
+
+[23] Techgenie in Technology.HOW TO MAKE A TINY BUG ROBOT AT HOME.https://www.instructables.com/id/How-to-Make-a-Tiny-Bug-Robot-at-Home/
+
+[24]Kalandar Suhail(8/10/13).BristleBot - (Make simple bug robot with in minute).https://www.youtube.com/watch?v=fvFo5O2Nq8k
+
+
+[25]Pinterest. https://www.pinterest.com/pin/222787512791518192/
+
+[26]GO BEATS NEWS(JUN 17 2013).Remote Controlled Cockroach Developed for Research.https://www.youtube.com/watch?v=63qwg7EBxbM
+
+[27]https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg
+
+[28]ARS TECHANIA.(25/8).https://arstechnica.com/gadgets/2016/01/intel-skylake-bug-causes-pcs-to-freeze-during-complex-workloads/
+
+[29]https://www.amazon.com/Torque-Cylinder-Magnetic-Electric-Motor/dp/B00AUCGG6U
+
+[30]DEMOCRACIAE JUSTICA(2016).https://www.democraciaejustica.org/galery/12-v-led-lighting.html
+
+[31]INDIAMART.https://www.indiamart.com/proddetail/carbon-resistor-16839112648.html
+
+[32]BCH Electric limited.https://bchindia.com/product/automation/sensors/
+
+[33]LM7805 5V Linear Voltage Regulator 1.5A IC 7805.https://probots.co.in/index.php?main_page=product_info&products_id=57
+
+[34]PROBOTS.Arduino Nano V3 Atmega328 CH340 IC 5V Board with Cable.https://probots.co.in/index.php?main_page=product_info&products_id=804
+
+[35]
+
+[36]
+
+
 ## IMAGES
 figure 1.4[4]: https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161 
 
