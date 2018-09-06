@@ -54,7 +54,7 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
 
         figure 1.2[2]
 ## LED
-### A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.[3]
+### A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated[3]. When a suitable current is applied to the leads,[4][5] electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
         figure 1.3[3]
 ## RESISTOR
@@ -65,13 +65,13 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
                                 figure1.4[4]
 ##  Photo sensors
 
-### A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused).[4]
+### A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused).[6]
 
 ![](https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161)
 
 figure 1.5[5]
 ## VOLTAGE REGULATOR
-### Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[5]
+### Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[7]
 
 ![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
                          figure 1.6[6] 
@@ -546,9 +546,19 @@ Sl.no|Components or parts used|mechanism identified|links
 # REFERENCES
 [1];1.Miller, Paul (2006-07-08). "Apple sneaks new logic board into whining MacBook Pros". Engadget. Archived from the original on 2013-10-04. Retrieved 2013-10-02.
 
-figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
+[2].sci-toys.com
+Herman, Stephen. Industrial Motor Control. 6th ed. Delmar, Cengage Learning, 2010. Page 251.
 
-[5];Electronicsforu.com
+[3]"LED". The American heritage science dictionary. Houghton Mifflin Company. 2005. led and LED. 
+
+[4] Daniel Gomez, FAE Avnet. "TI LED Lighting Solution Overview" (PDF). Texas Microsystems. p. 4. 
+
+[5]Steiger, S.; Veprek, R. G.; Witzigmann, B. (September 2009). tdkp/AQUA: Unified modelling of electroluminescence in nanostructures. 2009 9th International Conference on Numerical Simulation of Optoelectronic Devices. pp. 73–74. 
+figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg 
+ 
+[6]; http://info.bannersalesforce.com/xpedio/groups/public/documents/literature/pr_p1_t1_e.pdf.pdf Types of Optical Sensors, Banner Engineering Corporation 
+
+[7];Electronicsforu.com
 
 [8];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm 
 
