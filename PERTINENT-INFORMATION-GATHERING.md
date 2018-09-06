@@ -565,9 +565,11 @@ BY TARUN AGARWAL
 
 [18];{{Information |Description=반도체 릴레이 |Source=en:Image:Solid state relay.jpg|Date=2005년 9월 11일 |Author=en:User:Mike1024 |Permission= |other_versions= }
 
-[19];reed relay and reed switches
+[19];https://issuu.com/systemprotection/docs/different-types-of-relays.pptx/8.Different Types of Relays | Electrical Repairing Services  
+Published on Apr 28, 2017
 
-[20];AUTOMATION CONTOLS
+
+[20];AUTOMATION CONTOLS by Panasonic https://www3.panasonic.biz/ac/e/control/relay/app_circuits/index.jsp
 
 [21][22]
 
