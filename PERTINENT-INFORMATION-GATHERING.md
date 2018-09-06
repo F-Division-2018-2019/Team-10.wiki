@@ -17,16 +17,16 @@
 ### A mobile vibrator can be used to build a bug bot through which it can move around in a vibratory motion.It is made up of simple switch,button cells and wires. 
          
 
-##  2)using tooth brush
+##  2)Using tooth brush
 ![](https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg)
                Fig (2) model made using waste tooth brush[24]
-##  3)using waste bottle  cans
+##  3)Using waste bottle  cans
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc)
                 Fig (3) model made using bottle cans[25]
-##  4)using dead cockroach 
+##  4)Using dead cockroach 
 ![](https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg)
                 Fig (4) model made using dead cockroach [26]
-##  5)using nano chips
+##  5)Using nano chips
 ![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
                 fig (5) model made using chips and circuits[27] 
 
@@ -206,14 +206,9 @@ When the IR transmitter emits radiation, it reaches the object and some of the r
 
 
 ##  Antennae
-### 1.a conductor by which electromagnetic waves are sent out or received, consisting commonly of a wire or set of wires; aerial.
 
-### 2.Zoology. one of the jointed, movable, sensory appendages occurring in pairs on the heads of insects and most other arthropods[13]
-
-
-##  wings
-### They have very muscular and hard (thin&thick)wings.
-
+a.Zoology One of the paired, flexible, segmented sensory appendages on the head of an insect, myriapod, or crustacean functioning primarily as an organ of touch.
+b. Something likened to this sensory appendage, as in function or form:
 
 
 ## Servo motors
@@ -371,8 +366,8 @@ These relays can work with both AC and DC supply and attract a metal bar or a pi
 
 ### 5.PC board design[20]
 
-## GEAR
 
+## GEAR
 
 ### A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape. Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
 
@@ -493,8 +488,8 @@ Vibrating motor(6v)|110
 1 resistor(based on performance)|40
 Sensors|350
 Wood products|400
-Metal products(robot arms,metal strainer for wings,dc dynamo,etc|1200
-electric devices(wireless mother board)|400
+Metal products(robot arms,metal strainer for wings,dc dynamo,etc|900
+electric devices(wireless mother board)|200
 Accessories for aesthetic appearance|300
 1 x Arduino Nano|320
 1 x 7805 5V Regulator|80
@@ -503,10 +498,10 @@ Accessories for aesthetic appearance|300
 2 x LiPoly 300mAH Lithium Battery|150
 1 x Wire Coat Hanger (for the legs)|100
 3 x No.4 10mm Self Tapping Screws|250
-50mm Double Sided Foam Tape|100
+50mm Double Sided Foam Tape|70
 200mm Thin Wire (to attach the legs to the servo horns)|40
-Various Connectors|70
-TOTAL|4020
+Various Connectors|60
+TOTAL|3820
 
 # information collected by various resources
 
@@ -541,33 +536,36 @@ figure 1.3[3]:http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg
  
 [6]; http://info.bannersalesforce.com/xpedio/groups/public/documents/literature/pr_p1_t1_e.pdf.pdf Types of Optical Sensors, Banner Engineering Corporation 
 
-[7];Electronicsforu.com
+[7];Electronicsforu.com.https://www.youtube.com/user/efyeb
 
-[8];"Arduino - Introduction". arduino.cc
+[8];"Arduino - Introduction". arduino.cc.
+Arduino - The Documentary (2010): IMDb, Vimeo
 
-[9];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm
+[9];https://www.maxbotix.com/articles/how-ultrasonic-sensors-work.htm. Written By: Roderick Burnett Date Posted: 12-02-2018
 
-[10];https://www.electronicshub.org/ir-sensor/ 
+[10];https://www.electronicshub.org/ir-sensor/ ,https://www.youtube.com/user/electronicshuborg. 1 year ago
 
-[11]; https://www.electronicshub.org/ir-sensor/
+[11]; https://www.electronicshub.org/ir-sensor/,https://www.youtube.com/user/electronicshuborg. 1 year ago
 
-[12]; https://www.electronicshub.org/ir-sensor/
+[12]; https://www.electronicshub.org/ir-sensor/,https://www.youtube.com/user/electronicshuborg. 1 year ago
 
-[13];https://www.zoology.com/
+[13];link;THE FREE DICTONARY
+ BY FARLEX
 
-[14];https://www.edgefx.in/servo-motor-types-and-working-principle/
+[14];https://www.edgefx.in/servo-motor-types-and-working-principle/.EDGEFX.IN 
+BY TARUN AGARWAL
 
-[15];
+[15];ORIENTAL MOTOR;
+ https://www.youtube.com/user/OrientalMotorUSA
 
-[16];Sinclair, Ian R. (2001), Sensors and Transducers (3rd ed.), Elsevier, p. 262, ISBN 978-0-7506-4932-2
+[16];ORIENTAL MOTOR; https://www.youtube.com/user/OrientalMotorUSA
 
-[17];Flicar.com
+[17];Flicar.com. www.authorstream.com/PresentatIon/
+
 
 [18];{{Information |Description=반도체 릴레이 |Source=en:Image:Solid state relay.jpg|Date=2005년 9월 11일 |Author=en:User:Mike1024 |Permission= |other_versions= }
 
 [19];reed relay and reed switches
-
-
 
 [20];AUTOMATION CONTOLS
 
