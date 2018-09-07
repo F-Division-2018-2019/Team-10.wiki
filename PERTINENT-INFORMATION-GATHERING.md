@@ -12,23 +12,28 @@ In the current world of technology,robotics is playing a vital role in redefinin
 
 ##  1)USING A MOBILE VIBRATOR
 ![](https://cdn.instructables.com/FWW/FW76/IZYGHYKB/FWWFW76IZYGHYKB.LARGE.jpg)
-                Fig.(1)  model made using mobile vibrator[23]
+                
+                    Fig.(1)  model made using mobile vibrator[23]
 
 A mobile vibrator can be used to build a bug bot through which it can move around in a vibratory motion.It is made up of simple switch,button cells and wires. 
          
 
 ##  2)Using tooth brush
 ![](https://i.ytimg.com/vi/fvFo5O2Nq8k/maxresdefault.jpg)
-               Fig (2) model made using waste tooth brush[24]
+              
+                    Fig (2) model made using waste tooth brush[24]
 ##  3)Using waste bottle  cans
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTow67ggp86lntX4IiGEz2Cmk5XyZo3mDG63E_rUmZEGYSrGkqc)
-                Fig (3) model made using bottle cans[25]
+   
+                    Fig (3) model made using bottle cans[25]
 ##  4)Using dead cockroach 
 ![](https://i.ytimg.com/vi/63qwg7EBxbM/maxresdefault.jpg)
-                Fig (4) model made using dead cockroach [26]
+       
+                    Fig (4) model made using dead cockroach [26]
 ##  5)Using nano chips
 ![](https://www.nag.co.za/wp-content/uploads/2018/07/robot-insects.jpg)
-                fig (5) model made using chips and circuits[27] 
+               
+                    Fig (5) model made using chips and circuits[27] 
 
 # DIY PROJECTS
 PROJECT NAME|LINK|
@@ -45,34 +50,38 @@ basic roboroach|https://youtu.be/tMtim2yKsXU|
 ## 1. Motherboard
 A motherboard (sometimes alternatively known as the mainboard, system board, baseboard, planar board or logic board,[1] or colloquially, a mobo) is the main printed circuit board (PCB) found in general purpose microcomputers and other expandable systems. It holds and allows communication between many of the crucial electronic components of a system, such as the central processing unit (CPU) and memory, and provides connectors for other peripherals. Unlike a backplane, a motherboard usually contains significant sub-systems such as the central processor, the chipset's input/output and memory controllers, interface connectors, and other components integrated for general purpose use and applications. Motherboard specifically refers to a PCB with expansion capability and as the name suggests, this board is often referred to as the "mother" of all components attached to it, which often include peripherals, interface cards, and daughtercards: sound cards, video cards, network cards, hard drives, or other forms of persistent storage; TV tuner cards, cards providing extra USB or FireWire slots and a variety of other custom components.
 ![](https://cdn.arstechnica.net/wp-content/uploads/2016/01/core-i7-skylake-6700k-in-motherboard-640x427.jpg)
-                                       Fig.(6) MOTHER BOARD[28]
+                                      
+                    Fig.(6) MOTHER BOARD[28]
          
 # DC MOTOR
 An Electric DC motor is a machine which converts electric energy into mechanical energy. The working of DC motor is based on the principle that when a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force.[2]
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
-                Fig.(7) DC MOTOR [29]
+               
+                     Fig.(7) DC MOTOR [29]
 ## LED
 A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated[3]. When a suitable current is applied to the leads,[4][5] electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence.
 ![](http://i.ebayimg.com/images/i/271032322898-0-1/s-l1000.jpg)
-               Fig. (8) LED[30]
+                     
+                      Fig. (8) LED[30]
 ## RESISTOR
 Resistor is a part of circuit which opposes flow of current.It  is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.we6YKbBpd38-trKP7-PYDwHaE7&pid=15.1&P=0&w=240&h=161)
                
-                                Fig.(9)RESISTOR [31]
+                       Fig.(9)RESISTOR [31]
 ##  Photo sensors
 
 A photoelectric sensor, or photo eye, is an equipment used to discover the distance, absence, or presence of an object by using a light transmitter, often infrared, and a photoelectric receiver. They are largely used in industrial manufacturing. There are three different useful types: opposed (through beam), retro-reflective, and proximity-sensing (diffused).[6]
 
 ![](https://tse2.mm.bing.net/th?id=OIP.AscTgXYd7fyQD0XBfkqvpQHaFU&pid=15.1&P=0&w=223&h=161)
 
-            Fig (10)PHOTO SENSORS[32]
+                     Fig (10)PHOTO SENSORS[32]
 ## VOLTAGE REGULATOR
 Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.[7]
 
 ![](http://d1gsvnjtkwr6dd.cloudfront.net/large/SC-VR-L7805_LRG.jpg)
-                         Fig.(11) VOLTAGE REGULATOR [33]
+                         
+                       Fig.(11) VOLTAGE REGULATOR [33]
 ##  ARDUINO NANO
 Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world. The project's products are distributed as open-source hardware and software, which are licensed under the GNU Lesser General Public License (LGPL) or the GNU General Public License (GPL), permitting the manufacture of Arduino boards and software distribution by anyone. Arduino boards are available commercially in preassembled form, or as do-it-yourself (DIY) kits.
 
@@ -166,15 +175,17 @@ A lithium-ion battery or Li-ion battery is a type of rechargeable battery in whi
 
 ![](https://tse3.mm.bing.net/th?id=OIP.dxkHS4tD2E10B6U5LEMEiQHaHa&pid=15.1&P=0&w=300&h=300)
 
-               Fig.(13)lithium ion battery[35]
+                       Fig.(13)lithium ion battery[35]
 
 ![](https://tse3.mm.bing.net/th?id=OIP.hdsZh7H7lir7fR2bUXzamQHaHa&pid=15.1&P=0&w=300&h=300)
-               Fig.(14)dry battery[36]
+            
+                        Fig.(14)dry battery[36]
 
 ## Ultra sonic sensor 
 
 ![](https://www.inventelectronics.com/wp-content/uploads/2017/03/hcsr04-ultrasonic-sensor.jpg)
-                Fig.(15)ultra sonic sensor[37]
+               
+                        Fig.(15)ultra sonic sensor[37]
 
 An ultrasonic sensor is an instrument that measures the distance to an object using ultrasonic sound waves.An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object’s proximity.  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.  Ultrasonic sound vibrates at a frequency above the range of human hearing.  Transducers are the microphones used to receive and send the ultrasonic sound.Ultrasound is reliable in any lighting environment and can be used inside or outside.  Ultrasonic sensors can handle collision avoidance for a bot, and being moved often, as long as it isn’t too fast. .Ultrasonic sensors “are based on the measurement of the properties of acoustic waves with frequencies above the human audible range,” often at roughly 40 kHz 1). They typically operate by generating a high-frequency pulse of sound, and then receiving and evaluating the properties of the echo pulse.[9]   
 
@@ -182,19 +193,22 @@ An ultrasonic sensor is an instrument that measures the distance to an object us
 Infrared technology addresses a wide variety of wireless applications. The main areas are sensing and remote controls. The frequency range of infrared is higher than microwave and lesser than visible light. An infrared sensor emits and/or detects infrared radiation to sense its surroundings. The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.[10]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg )
-                   Fig.(16)how ir sensor works [38]
+                  
+                         Fig.(16)how ir sensor works [38]
 
 ## IR Transmitter 
 Infrared Transmitter is a light emitting diode (LED) which emits infrared radiations. 
 Hence, they are called IR LED’s. Even though an IR LED looks like a normal LED, the radiation emitted by it is invisible to the human eye[11]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-LED.png )
-                            Fig.(17) LED [39]
+                          
+                           Fig.(17) LED [39]
 
 ## IR Receiver 
 Infrared receivers are also called as infrared sensors as they detect the radiation from an IR transmitter. IR receivers come in the form of photodiodes and phototransistors. Infrared Photodiodes are different from normal photo diodes as they detect only infrared radiation[12]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/01/IR-Receiver.jpg )
+                           
                            Fig.(18) Ir receiver LED [40] 
 
 ## Principle of Working 
@@ -222,20 +236,23 @@ These motors are classified into different types based on their application like
 ## DC Servo Motor
 
 ![](https://inverterdrive.com/prodimage/600_Parvex-RS440GR1000-1.jpg)
-               Fig.(19)Dc servo motor[41]
+             
+                         Fig.(19)Dc servo motor[41]
 
 Generally, this motor has a separate DC source in the winding and the armature winding field. The control can be archived either by controlling the armature current or field current. Field control comprises some benefits over armature control. Similarly, armature control comprises some benefits over field control. Based on the uses the control should be functional to the DC servo motor. This motor offers very precise and also quickly react to start or stop commands due to the low armature inductive reactance. These motors are used in related equipment’s and computerized mathematically controlled machines.
 
 ## AC Servo Motor
 
 ![](https://www.ato.com/content/images/thumbs/0000596_75-kw-ac-servo-motor-380v-96-nm-1500-rpm_550.jpeg)
-                              Fig.(20) Ac servo motor[42]
+                            
+                         Fig.(20) Ac servo motor[42]
 
 This motor includes encoder which is usedwith controllers for giving closed loop control and also feedback. This motor can be employed to high accuracy and also controlled exactly as required for the applications. Often these motors have advanced designs of easiness or better bearings and some simple designs also use higher voltages in order to achieve greater torque. AC motor applications, mainly involve in robotics, automation, CNC machinery,etc.
 
 ## Positional Rotation Servo Motor
 
 ![](https://cdn.sparkfun.com//assets/parts/2/9/1/1/09347-1.jpg)
+                        
                          Fig.(21)servo motor[43]
 
 This is a most common type of motor and the o/p of the shaft rotates in about 180o. It comprises physical stops situated in the gear device to stop revolving outside limits to protect the rotation sensor. These common servomotors include in radio controlled cars, radio controlled water, toys, aircraft, robots, and many other applications.
@@ -243,14 +260,16 @@ This is a most common type of motor and the o/p of the shaft rotates in about 18
 ## Continuous Rotation Servo Motor
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41XKbWvnYIL._SX342_.jpg)
-                              Fig.(22)Continuous rotation servo motor [44]
+                            
+                          Fig.(22)Continuous rotation servo motor [44]
 
 This motor is quite correlated to the common positional rotation servo motor, but it can move in any direction indefinitely. As per the speed & direction of rotation, the control signal rather than set the static position of the servo is assumed.The range of potential commands causes the motor to rotate clockwise or anticlockwise as chosen, at varying speed, depending on the command signal. This kind of motor is used in a radar dish and it can be used as a drive motor on a mobile robot.
 
 ## Linear Servo Motor
 
 ![](http://www.nipponpulse.com/images/sized/images/uploads/content/3_lsms_2-181x137.jpeg)
-                                Fig.(23)Linear servo motor [45]
+                               
+                            Fig.(23)Linear servo motor [45]
 
 This motor is also similar the positional rotation servo motor, that is discussed above, but with an extra gears to alter the o/p from circular to back-and-forth. These motors are not simple to find, but sometimes you can find them at hobby stores where they are used as actuators in higher model airplanes.
 
@@ -292,19 +311,22 @@ The output control method of a speed control circuit can be divided roughly into
 
 The construction of the single phase and three-phase induction motors includes a stator where the primary winding is wound and a basket-shaped, solid aluminum die cast rotor. The rotor is low-cost because the structure is simple and does not use a magnet.
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/classification-speed-control-motors.jpg)
-                     Fig.(24)Flow chart of construction of motor[46]
+                    
+                           Fig.(24)Flow chart of construction of motor[46]
 ## AC Speed Control Motor System
 
 When the speed of this motor is to be controlled, a tacho-generator is used to detect the speed and is attached to the motor . The tacho-generator is made of a magnet connected directly to the motor shaft and a stator coil that detects the magnetic poles, and generates an AC voltage at 12 cycles per revolution. Since this voltage and frequency increase with a rise of the rotational speed, the rotational speed of the motor is controlled based on this signal.
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/induction-motor-construction.jpg)
-                 Fig.(25) Speed motor control [47]
+               
+                           Fig.(25) Speed motor control [47]
 
 
 ##  Simple Voltage Control
 Available voltage control methods include control by a transformer or by phase control. when voltage is controlled by using a transformer. This method is not so easy to do with an AC speed control motor. Alternately, the AC voltage can be adjusted by setting the ON/OFF time of every half cycle of the AC voltage (50 or 60Hz) applied to the motor using a switching element (thyristor or triac) that can directly turn on and off the AC voltage. Speed control is obtained by the phase control method by controlling the r.m.s. value of the AC voltage.
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/voltage-change-by-transformer.jpg)
-                        Fig.(26) wave form of simple voltage control [48]
+                      
+                         Fig.(26) wave form of simple voltage control [48]
                              
 
  ##  Duty Control of ON/OFF
@@ -314,13 +336,15 @@ The speed control method of our inverter units is divided into the two types: op
 a configuration of the open-loop control in a block diagram[15]
 
 ![](https://www.orientalmotor.com/images/brushless-dc-motors/open-loop-control.jpg)
-            Fig.(27)flow chart of duty control[49]
+                     
+                           Fig.(27)flow chart of duty control[49]
 
 ## Relay
 A relay is an electrically operated switch. Many relays use an electromagnet to mechanically operate a switch, but other operating principles are also used, such as solid-state relays. Relays are used where it is necessary to control a circuit by a separate low-power signal, or where several circuits must be controlled by one signal. The first relays were used in long distance telegraph circuits as amplifiers: they repeated the signal coming in from one circuit and re-transmitted it on another circuit. Relays were used extensively in telephone exchanges and early computers to perform logical operations.[16]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/60/Latching_relay_bistable_permanent_magnet.jpg)
-                 Fig.(28)Relay[50]
+                
+                                Fig.(28)Relay[50]
 
 
 ## Different Types of Relays
@@ -334,7 +358,8 @@ These relays are constructed with electrical, mechanical and magnetic components
 ## MECHANISM.
 These relays can work with both AC and DC supply and attract a metal bar or a piece of metal when power is supplied to the coil. This can be a plunger being drawn towards the solenoid or an armature being attracted towards the poles of an electromagnet as shown in the figure. These relays don’t have any time delays so these are used for instantaneous operation.
 ![](https://c1.staticflickr.com/4/3698/13462977243_d480e5440a.jpg)
-            Fig.(29)mechanism of relay[51]
+        
+                          Fig.(29)mechanism of relay[51]
 
 ## Solid State Relays
 
@@ -352,7 +377,8 @@ These relays are based on the effects of heat, which means – the rise in the a
 
 Reed Relays consist of a pair of magnetic strips (also called as reed) that is sealed within a glass tube. This reed acts as both an armature and a contact blade.  The magnetic field applied to the coil is wrapped around this tube that makes these reeds move so that switching operation is performed.[19]
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Reedrelay.jpg)
-                      Fig.(30)scale of relay[52]
+                     
+                         Fig.(30)scale of relay[52]
 
 ## APPLICAIONS OF RELAY
 
@@ -438,7 +464,8 @@ The Ultrasonic Sensor sends out a high-frequency sound pulse and then times how 
 A six legged robot is a mechanical vehicle that walks on six legs. Since a robot can be statically stable on three or more legs, a six-legged robot has a great deal of flexibility in how it can move. If legs become disabled, the robot may still be able to walk. Furthermore, not all of the robot's legs are needed for stability; other legs are free to reach new foot placements or manipulate a payload. Six-legged robot is developed which uses a simple mechanism and can move and work with high efficiency. These are connected to each other through a 6-DOF mechanism. Thus, when the robot stands on three legs, or one leg-base is placed on the ground, the other leg-base can be used as a 6-DOF manipulator or active working platform. The output force, velocity, and movable range of various mechanisms for connecting the two leg-bases were compared and the results showed that good performance could be achieved with a serial-parallel hybrid mechanism consisting of three 6-DOF serial linked arms positioned with radial symmetry about the center of each leg-base, each composed of two active and four passive joints. Walking experiments with this robot confirm that this mechanism has satisfactory performance not only as a walking robot but also as an active walking platform.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Beetle_robot.jpg/330px-Beetle_robot.jpg)
-                                Fig.(31)Six legged robot[53]
+                               
+                             Fig.(31)Six legged robot[53]
 
 
 https://www.youtube.com/watch?v=G_ZHQDgM_ak
@@ -452,26 +479,30 @@ https://www.youtube.com/watch?v=yMyDZhVkDBI
 The most popular locomotion mechanism in man made vehicles is wheeled locomotion; so it is not surprising that it is often used in robotics. Reasons for this are the easy mechanical implementation of the wheel, there is no need of balance control if the vehicle has at least three or in some case two wheels and wheeled locomotion is relatively power efficient, even at high speed . The problems of wheeled robots are different from the problems of legged robots, stability is not such a profoundly problem like it is in legged locomotion, but there are some others. The focus in wheeled robotics is on traction and stability in rough terrain, manoeuvrability and control.
 
 ![](http://rovercompany.ru/Project/Finland/12.jpg)
-                                Fig.(32)a robot made using wheels[54]
+                               
+                          Fig.(32)a robot made using wheels[54]
 
 ## Quadrupedal Locomotion
 Legged robots have the potential to go where traditional robotic platforms that use wheels or treads cannot. This level of mobility is critical for robots that are developed to work as part of a human team or squad. Beyond just the mobility aspect, though, the robots must be capable of both maintaining pace with their human counterparts, and functioning for an extended period of time. If possible, these robots can then be used for countless tasks such as reconnaissance and load carrying, assisting their human team members as they go about their work.
 
 ![](https://static1.squarespace.com/static/508aeee9e4b0660daf192355/t/5acd043570a6adaedba06e1b/1523385421819/llama.png?format=500w)
-                       Fig.(33)Quadrupedal mechanism[55]
+                    
+                          Fig.(33)Quadrupedal mechanism[55]
 
 ## Tracked slip/skid locomotion 
 
 Wheeled locomotion offers some disadvantages, especially in case of omnidirectional vehicles using spherical or Swedish wheels, in rough, loose terrain, due to the increasing rolling friction which causes power inefficiencies ; furthermore vehicles using wheels are just able to cross gaps that are smaller as the diameter of the vehicles wheels. In tracked slip/skid locomotion vehicles using tracks like a tank, one example of a robot using this concept is the Nanokhod robot  which probably will go to mars. A tracked vehicle is steered by moving the tracks with different speed in the same direction or in opposite direction. The use of tracks offers a much larger area of ground contact, so the vehicles traction on loose surface is much better than the traction of wheels, furthermore the vehicle is able to drive through rougher terrain than wheeled vehicles are (it is for example able to cross larger gaps). Due to the large contact patches, tracked vehicles usually change their direction by skidding, where a large part of the vehicle slides against the ground, so the vehicle needs a lot of space to change the orientation of the chassis. The skidding movement has some other disadvantages which are coupled with the steering method itself and the surface. When the surface is hard (for example a tarred road) the vehicle is not able to slide against it, this increases the friction during steering and with this the power consumption of the vehicle..
 
 ![](https://www.tutorialspoint.com/artificial_intelligence/images/tracked_robot.jpg)
-                               Fig.(34)skid locomotion[56]
+                              
+                            Fig.(34)skid locomotion[56]
 
 ## Walking wheelS
 Legged robots are able to climb stairs and travel through rough terrain, but they offer some inefficiencies on flat surface and controlling the robots is difficult. Wheeled robots are very energy efficient on hard surface, even at high speed, but most of them are surely not able to climb stairs. One idea is a hybrid solution which combines the advantages of legged and wheeled locomotion. A robot which uses ‘walking wheels’ to locomote. Shrimp has six motorized wheels and is capable to climb barriers that are two times larger than its wheel diameter. Shrimp has a steering wheel in the front and rear and two wheels arranged in a bogie at each side. Steering is realized by synchronizing the steering of the front and rear wheel and speed difference of the bogie wheels. This steering method allows high precision manoeuvres with a minimal skid movement of the four bogie wheels. One of the most interesting features of shrimp is that it is able to overcome obstacles passively, that means that the robot has no sensors to detect an obstacle, the robot’s mechanical structure is able to adapt the profile of the terrain.
 
 ![](https://www.researchgate.net/profile/Antonio_Gonzalez_Rodriguez/publication/221907929/figure/fig6/AS:305048354607104@1449740603033/ADAMS-model-of-the-hybrid-locomotion-robot-used-to-test-the-proposed-leg-design.png)
-                                   Fig.(35)mechanism of walking wheels [57]
+                                  
+                         Fig.(35)mechanism of walking wheels [57]
 
 
 
@@ -503,7 +534,7 @@ Accessories for aesthetic appearance|300
 Various Connectors|60
 TOTAL|3820
 
-# information collected by various resources
+# Information collected by various resources
 
 Sl.no|Components or parts used|mechanism identified|links
 ------|------------------------|--------------------|-------|
