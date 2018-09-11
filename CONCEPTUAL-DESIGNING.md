@@ -24,3 +24,8 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 ### Concept 1
 
 ![](https://user-images.githubusercontent.com/42735769/45356847-20a94280-b5e2-11e8-9afa-2cd90eaa22c8.jpg)
+
+
+### Concept 2
+
+![](https://user-images.githubusercontent.com/42735769/45356995-a3320200-b5e2-11e8-8aba-b6e9b7e9e539.jpg)
