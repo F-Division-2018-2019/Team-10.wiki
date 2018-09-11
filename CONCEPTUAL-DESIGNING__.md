@@ -3,7 +3,7 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 
 ## Task 2.2 -Use case diagram
 
-![](https://user-images.githubusercontent.com/42735435/45353391-50ebe380-b5d8-11e8-9b65-c46c4c5b7826.png)
+![](https://user-images.githubusercontent.com/42735769/45359307-c44a2100-b5e9-11e8-962f-c189121fb089.png)
 
 ## Functional structure
 ![](https://user-images.githubusercontent.com/42735769/45354824-4f241f00-b5dc-11e8-983f-cd545df76b78.png)
