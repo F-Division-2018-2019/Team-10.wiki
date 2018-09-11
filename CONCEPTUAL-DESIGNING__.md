@@ -8,6 +8,38 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 ## Functional structure
 ![](https://user-images.githubusercontent.com/42735769/45354824-4f241f00-b5dc-11e8-983f-cd545df76b78.png)
 
+## USER-CASE: SWICH ON/OFF
+|User|System(bug-bot)|
+|-----|---------------|
+|1]push the 'power on' button on bot|2]Receives the signal of getting switched on|
+|                                    |3]Makes a sound as an indication|
+|4]Push the 'power off' button on bot|5]Receive the signal of getting switched off|
+
+## USER-CASE: MOVEMENT OF BUG-BOT
+|User|System(bug-bot)|
+|-----|---------------|
+|1]Make a connection with bug bot|2]Gets a connection with the controlling device|
+|3]Use the arrow key to move forward|4]Moves forward|
+|5]Use the arrow key to move backward|6]Moves backward|
+|7]Use the arrow key to move left and then right|8]moves left and then towards right|
+|8]Disconnects from the bug-bot|                           |
+
+## USER-CASE: SENSING OF OBSTACLES
+|User|System(bug-bot)|
+|-----|---------------|
+|      |1]Sense the object and makes a beep sound|
+|      |2]Starts to flatten its wings|
+|3]User change the direction of bug-bot|4]Change its direction|
+
+## USER-CASE: REPLACEMENT OF BATTERIES
+|User|System(bug-bot)|
+|-----|---------------|
+|       |1]Bug bot stops working|
+|2]Switch off the controlling device|    |
+|3]Removes old discharged dry cells |      |
+|4]Put new dry cells |5]Starts working|
+
+
 ## List of inputs and outputs
 
 ![](https://user-images.githubusercontent.com/42735769/45355223-77604d80-b5dd-11e8-8fd2-7304b98c814e.png)
