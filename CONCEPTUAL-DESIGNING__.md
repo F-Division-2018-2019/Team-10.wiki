@@ -18,7 +18,7 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 
 ## Glass box
 
-![](https://user-images.githubusercontent.com/42735435/45357427-d032e480-b5e3-11e8-938f-23d303bd7f8b.png)
+![](https://user-images.githubusercontent.com/42735435/45371116-69272700-b607-11e8-8f3b-4be649b6ed20.png)
 
 ## Morphological chart
 
