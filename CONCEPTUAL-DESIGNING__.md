@@ -56,7 +56,7 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 
 ## Black box model
 
-![](https://user-images.githubusercontent.com/42718629/45355284-9ced5700-b5dd-11e8-83ca-8e486443ca15.png)
+![](https://user-images.githubusercontent.com/42718629/45418189-7b55a380-b6a1-11e8-8c22-ee643ec03903.png)
 
 ## Glass box
 
