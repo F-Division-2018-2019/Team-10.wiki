@@ -100,33 +100,33 @@ Below are identified and prioritised objectives :
 
 
 Assign weightage for the stated objectives  
-OBJECTIVE|	WEIGHTAGE
+|OBJECTIVE|	WEIGHTAGE|
+|---------|--------|
+|Cost|	7|
 
-Cost|	7
+|Movement of bug bot|	6|
 
-Movement of bug bot|	6
+|Sensing |	2|
 
-Sensing |	2
+|Shape 	|8|
 
-Shape 	|8
+|Use of standardized part|	5|
 
-Use of standardized part|	5
-
-Ease of use|	9
+|Ease of use|	9|
 
  
 PUGH Chart
 
-OBJECTIVE|	Design idea 1|	Design idea 2|	Design idea 3|	Design idea 4
-
-cost|	--|	-|	+|	Datum 
-Movement of bug bot|	++	|--	|--	|Datum
-Sensing |	+	|-	|--	|Datum 
-Shape |	++	|+	|--	||Datum 
-Use of standardized part|	--|	-|	+|	Datum 
-Ease of use |	-	|+	|+	|Datum 
-+score|	30|	17|	21	|
--score|	33|	26|	32|	
-Total 	|-3	-9|	-11|0	
+|OBJECTIVE|	Design idea 1|	Design idea 2|	Design idea 3|	Design idea 4|
+|--------|-------|-------|-------|------|
+|cost|	--|	-|	+|	Datum |
+|Movement of bug bot|	++	|--	|--	|Datum|
+|Sensing |	+	|-	|--	|Datum |
+|Shape |	++	|+	|--	||Datum |
+|Use of standardized part|	--|	-|	+|	Datum| 
+|Ease of use |	-	|+	|+	|Datum| 
+|+score|	30|	17|	21	|     |
+|-score|	33|	26|	32|	|
+|Total 	|-3|	-9|	-11|0	|
 
 
