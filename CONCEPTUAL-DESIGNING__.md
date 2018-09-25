@@ -136,4 +136,9 @@ The best concept selected is design idea 4
 |          |use of standardized part|--|the making   of this model requires lots of complicatied circuit |
 |         |ease of use|-|the making of this model requires many working parts hence so it should be handled by adults|
 
+|Design idea no.| objective | score  given| justification|
+|-----------|--------|---------|-------------------|
+|               |cost |-|compared to perivous one there no use of high cost circuits |
+|             |movement of bug bot|--|here there is use of rods which may not be stable all the times|
+|    2    | sensing |-|the sensors are fixed to the upper end of the bot hence the sensing will not be efficient |
 
