@@ -127,3 +127,13 @@ PUGH Chart
 
 The best concept selected is design idea 4
 
+|Design idea no.| objective | score  given| justification|
+|-----------|--------|---------|-------------------|
+|               |cost |--|the total cost of the making may cost more than the limit cost as many of the things used are costly|
+|             |movement of bug bot|++|here there is use of wheels by which the movement is easy and faster|
+|    1    | sensing |+|the sensors are provided at the top of the bug bot and hence the sensing is at faster rate|
+|          |shape|++|the shape of this model is oval and hence it has good appearance |
+|          |use of standardized part|--|the making   of this model requires lots of complicatied circuit |
+|         |ease of use|-|the making of this model requires many working parts hence so it should be handled by adults|
+
+
