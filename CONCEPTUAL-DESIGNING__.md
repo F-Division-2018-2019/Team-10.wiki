@@ -83,3 +83,50 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 
 
 ![](https://user-images.githubusercontent.com/42735769/45357188-281d1b80-b5e3-11e8-8901-0e133f667220.jpg)
+
+Below are identified and prioritised objectives :
+
+1. cost
+
+2. movement of bug bot
+
+3. sensing 
+
+4.shape
+
+5.use of standardized parts
+
+6.ease of use
+
+
+Assign weightage for the stated objectives  
+OBJECTIVE||	WEIGHTAGE
+
+Cost||	7
+
+Movement of bug bot||	6
+
+Sensing ||	2
+
+Shape 	||8
+
+Use of standardized part||	5
+
+Ease of use||	9
+
+ 
+PUGH Chart
+
+OBJECTIVE||	Design idea 1||	Design idea 2||	Design idea 3||	Design idea 4
+
+cost||	--||	-||	+||	Datum 
+Movement of bug bot||	++	||--	||--	||Datum
+Sensing ||	+	||-	||--	||Datum 
+Shape ||	++	||+	||--	||Datum 
+Use of standardized part||	--||	-||	+||	Datum 
+Ease of use ||	-	||+	||+	||Datum 
++score||	30||	17||	21	||
+-score||	33||	26||	32||	
+Total 	||-3	-9||	-11||0	
+
+
