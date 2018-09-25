@@ -100,8 +100,11 @@ Below are identified and prioritised objectives :
 
 
 Assign weightage for the stated objectives  
+
 |OBJECTIVE|	WEIGHTAGE|
+
 |---------|--------|
+
 |Cost|	7|
 
 |Movement of bug bot|	6|
