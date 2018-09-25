@@ -102,19 +102,12 @@ Below are identified and prioritised objectives :
 Assign weightage for the stated objectives  
 
 |OBJECTIVE|	WEIGHTAGE|
-
 |---------|--------|
-
 |Cost|	7|
-
 |Movement of bug bot|	6|
-
 |Sensing |	2|
-
 |Shape 	|8|
-
 |Use of standardized part|	5|
-
 |Ease of use|	9|
 
  
