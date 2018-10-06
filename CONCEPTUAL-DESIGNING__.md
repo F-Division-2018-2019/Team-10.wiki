@@ -69,7 +69,7 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 
 ### Concept 1
 
-![](https://user-images.githubusercontent.com/42735435/46572426-1d1b9800-c9a3-11e8-9bf9-3005d8592b7b.jpg)
+![](https://user-images.githubusercontent.com/42735435/46572861-83f07f80-c9aa-11e8-9cb5-a334638d90b7.jpg)
 
 ### Concept 2
 
