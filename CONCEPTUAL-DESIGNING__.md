@@ -133,15 +133,15 @@ The best concept selected is design idea 4
 |             |movement of bug bot|++|here there is use of wheels by which the movement is easy and faster|
 |    1    | sensing |+|the sensors are provided at the top of the bug bot and hence the sensing is at faster rate|
 |          |shape|++|the shape of this model is oval and hence it has good appearance |
-|          |use of standardized part|--|the making   of this model requires lots of complicatied circuit |
+|          |use of standardized part|--|the making   of this model requires lots of complicated circuit |
 |         |ease of use|-|the making of this model requires many working parts hence so it should be handled by adults|
 
 |Design idea no.| objective | score  given| justification|
 |-----------|--------|---------|-------------------|
-|               |cost |-|compared to perivous one there no use of high cost circuits |
+|               |cost |-|compared to previous one there no use of high cost circuits |
 |             |movement of bug bot|--|here there is use of rods which may not be stable all the times|
 |    2    | sensing |-|the sensors are fixed to the upper end of the bot hence the sensing will not be efficient |
-|          |shape|+|basically the model is asethically beautiful as all the circuit are struck inside the model |
-|          |use of standardized part|-|the making   of this model does not requires lots of complicatied circuit |
+|          |shape|+|basically the model is aesthetically beautiful as all the circuit are struck inside the model |
+|          |use of standardized part|-|the making   of this model does not requires lots of complicated circuit |
 |         |ease of use|+|the making of this model is simple without much use of complicated system |
 
