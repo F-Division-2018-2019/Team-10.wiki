@@ -125,7 +125,7 @@ PUGH Chart
 |-score|	33|	26|	32|	|
 |Total 	|-3|	-9|	-11|0	|
 
-The best concept selected is design idea 4
+The best concept selected is design idea 1
 
 |Design idea no.| objective | score  given| justification|
 |-----------|--------|---------|-------------------|
