@@ -73,7 +73,7 @@ Newly launched insect museum is willing to make an aesthetically pleasing remote
 
 ### Concept 2
 
-![](https://user-images.githubusercontent.com/42735435/46572944-e302c400-c9ab-11e8-8e58-d56017de5cb1.jpg)
+![](https://user-images.githubusercontent.com/42735435/46580188-c0b98680-ca3d-11e8-85e8-29929172ac25.jpg)
 
 ### Concept 3
 
@@ -144,4 +144,10 @@ The best concept selected is design idea 1
 |          |shape|+|basically the model is aesthetically beautiful as all the circuit are struck inside the model |
 |          |use of standardized part|-|the making   of this model does not requires lots of complicated circuit |
 |         |ease of use|+|the making of this model is simple without much use of complicated system |
+
+
+## PRODUCT ARCHITECHTURE
+
+### GLASS BOX CLUSTERING
+
 
