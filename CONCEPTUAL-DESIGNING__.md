@@ -150,4 +150,5 @@ The best concept selected is design idea 1
 
 ### GLASS BOX CLUSTERING
 
+![](https://user-images.githubusercontent.com/42735435/46580261-09257400-ca3f-11e8-9d81-82296380d815.png)
 
