@@ -158,7 +158,7 @@ The best concept selected is design idea 1
 
 ![](https://user-images.githubusercontent.com/42735435/47713745-07775680-dc61-11e8-8793-667ba2b9ad82.png)
 
-
+## INTERACTION DETAILS
 
 ![](https://user-images.githubusercontent.com/42735435/47715893-211b9c80-dc67-11e8-8e3d-89bd423ee86b.png)
 
