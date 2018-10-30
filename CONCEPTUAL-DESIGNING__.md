@@ -155,3 +155,5 @@ The best concept selected is design idea 1
 
 ![](https://user-images.githubusercontent.com/42735435/47713310-02fe6e00-dc60-11e8-98fd-a16a15252e4c.png)
 
+
+![](https://user-images.githubusercontent.com/42735435/47713745-07775680-dc61-11e8-8793-667ba2b9ad82.png)
