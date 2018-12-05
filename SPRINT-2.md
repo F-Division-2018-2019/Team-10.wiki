@@ -24,3 +24,4 @@ SPRINT 2
 
 ### BUILDING PHASE
 
+![](https://user-images.githubusercontent.com/42735435/49536210-f79c0380-f8eb-11e8-8fcb-89b9b3384681.jpg)
