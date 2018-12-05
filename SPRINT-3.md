@@ -16,6 +16,10 @@ SPRINT 3
 |4.|charge|battery|6v|1|
 |5.|light|led|2v|2|
 
+### FLOWCHART
+
+![](https://user-images.githubusercontent.com/42735435/49541182-05578600-f8f8-11e8-99c4-25ffa7525cdb.png)
+
 
 ###BUILDING PHASE
 
