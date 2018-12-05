@@ -179,6 +179,19 @@ The best concept selected is design idea 1
 
 
 bill of materials
+
+|SL.NO.|	Part name|	Materials with which the parts is to be made of	|Description about parts|Quantity| 
+|------|-------|-------|-----|-------|
+|1.|	base|	Acrylic sheet|	Length :200mm Width :120mm|1|
+|2.|	wheels|	--|	10mm diameter|	2	|--|
+|3.|	4 channel relay	|--	|--|	1|	--|
+|4.|	Motor holder 	|T shaped| acrylic sheet|	5mm|
+|5.|	Bo motor	|--	|--|	2|	--|
+|6.|	Nuts and bolts|	--	|M2 x 25mm	|8|	
+
+
+
+
 ![image](https://user-images.githubusercontent.com/42735769/49511808-2c8b6480-f8b2-11e8-993c-f9ac2adcd616.png)
 
 
