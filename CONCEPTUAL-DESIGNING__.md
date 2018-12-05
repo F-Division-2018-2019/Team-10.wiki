@@ -185,7 +185,7 @@ bill of materials
 |1.|	base|	Acrylic sheet|	Length :200mm Width :120mm|1|
 |2.|	wheels|	--|	10mm diameter|	2	|--|
 |3.|	4 channel relay	|--	|--|	1|	--|
-|4.|	Motor holder 	|T shaped| acrylic sheet|	5mm|
+|4.|	Motor holder 	|T shaped| acrylic sheet 5mm|	1|
 |5.|	Bo motor	|--	|--|	2|	--|
 |6.|	Nuts and bolts|	--	|M2 x 25mm	|8|	
 
