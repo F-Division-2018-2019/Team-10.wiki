@@ -1,6 +1,12 @@
 SPRINT 3
+### PLANNING PHASE
+
+### CIRCUIT DIAGRAM
 
 ![image](https://user-images.githubusercontent.com/42735769/49508785-97846d80-f8a9-11e8-832c-2c18cc7534af.png)
+
+
+### BILL OF MATERIALS
 
 |sl.no.|Part name|Material with which the part is made up of|Description about part|Quantity required|
 |-------|-------|--------|--------|-----|
@@ -10,6 +16,10 @@ SPRINT 3
 |4.|charge|battery|6v|1|
 |5.|light|led|2v|2|
 
+
+###BUILDING PHASE
+
+![](https://user-images.githubusercontent.com/42735435/49537744-c7566400-f8ef-11e8-8b15-d4d1ad20bf12.jpg)
 
 
 Statement of expenditure
