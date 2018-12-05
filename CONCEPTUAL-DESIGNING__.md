@@ -170,11 +170,22 @@ The best concept selected is design idea 1
 
 ## SPRINT 1
 
+
+
+
+
 ![](https://user-images.githubusercontent.com/42735769/49509839-86892b80-f8ac-11e8-8648-cca55912fd09.png)
 
 
 
+
+![image](https://user-images.githubusercontent.com/42735769/49510202-82114280-f8ad-11e8-81f2-b9d412662301.png)
+
+
+
+
 ![image](https://user-images.githubusercontent.com/42735769/49508785-97846d80-f8a9-11e8-832c-2c18cc7534af.png)
+
 
 
 
