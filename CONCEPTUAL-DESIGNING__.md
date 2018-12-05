@@ -184,8 +184,16 @@ bill of materials
 
 
 
-
+SPRINT 2
 ![image](https://user-images.githubusercontent.com/42735769/49510202-82114280-f8ad-11e8-81f2-b9d412662301.png)
+
+|sl.no.|Part Name| Material with which the part is made up of | Description about parts | Quantity required|
+|1.| DC motor|--|--|1|
+|2.|Gear |--|--|2|
+|3.|flying mechanism stand|Acrylic sheet|Thickness:3mm|1|
+|4.|flying mechanism parts|Acrylic sheet|Thickness:3mm|8|
+|5.|flying mechanism gears|Acrylic sheet|thickness:3mm|2|
+|6.|single channel relay|--|--|1|
 
 
 
