@@ -188,8 +188,18 @@ bill of materials
 |4.|	Motor holder 	|T shaped| acrylic sheet 5mm|	1|
 |5.|	Bo motor	|--	|--|	2|	--|
 |6.|	Nuts and bolts|	--	|M2 x 25mm	|8|
+
+
+
+
+
 SPRINT 2
 ![image](https://user-images.githubusercontent.com/42735769/49510202-82114280-f8ad-11e8-81f2-b9d412662301.png)
+
+
+
+
+
 
 |sl.no.|Part Name| Material with which the part is made up of | Description about parts | Quantity required|
 |------|------|-------|---------|--------|
