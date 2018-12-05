@@ -22,6 +22,11 @@
 |6.|	Nuts and bolts|	--	|M2 x 25mm	|8|
 
 
+### FLOWCHART
+
+![](https://user-images.githubusercontent.com/42735435/49539256-400aef80-f8f3-11e8-9de9-ca14da7628e8.png)
+
+
 ### BUILDING PHASE
 
 
