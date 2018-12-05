@@ -225,5 +225,24 @@ SPRINT 3
 
 
 
+Statement of expenditure
+
+|sl.no.|item with description|Quantity|Price in Rs.|
+|1.|Ardiuno uno| 1|420|
+|2.|bluetooth module|1|240|
+|3.|ultrasonic sensor|1|100|
+|4.|bo motor|2|160|
+|5.|DC motor|1|230|
+|6.|6v lead acid battery|1|250|
+|7.|single channel relay|5|450|
+|8.|jumper wires|30|60|
+|9.|led lights|2|10|
+|10.|9v battery|1|50|
+|11.|cable|1|70|
+|12.|decoration|--|250|
+|             total      |2600|
+
+
+
 
 
