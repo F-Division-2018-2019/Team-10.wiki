@@ -22,6 +22,10 @@ SPRINT 2
 |6.|single channel relay|--|--|1|
 |7.|nuts and bolts|--|M1x10mm|20|
 
+### FLOWCHART
+
+![](https://user-images.githubusercontent.com/42735435/49540250-9d07a500-f8f5-11e8-8e2a-76ae209989ed.png)
+
 ### BUILDING PHASE
 
 ![](https://user-images.githubusercontent.com/42735435/49536210-f79c0380-f8eb-11e8-8fcb-89b9b3384681.jpg)
