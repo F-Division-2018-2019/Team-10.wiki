@@ -187,16 +187,7 @@ bill of materials
 |3.|	4 channel relay	|--	|--|	1|	--|
 |4.|	Motor holder 	|T shaped| acrylic sheet 5mm|	1|
 |5.|	Bo motor	|--	|--|	2|	--|
-|6.|	Nuts and bolts|	--	|M2 x 25mm	|8|	
-
-
-
-
-![image](https://user-images.githubusercontent.com/42735769/49511808-2c8b6480-f8b2-11e8-993c-f9ac2adcd616.png)
-
-
-
-
+|6.|	Nuts and bolts|	--	|M2 x 25mm	|8|
 SPRINT 2
 ![image](https://user-images.githubusercontent.com/42735769/49510202-82114280-f8ad-11e8-81f2-b9d412662301.png)
 
@@ -208,14 +199,19 @@ SPRINT 2
 |4.|flying mechanism parts|Acrylic sheet|Thickness:3mm|8|
 |5.|flying mechanism gears|Acrylic sheet|thickness:3mm|2|
 |6.|single channel relay|--|--|1|
+|7.|nuts and bolts|--|M1x10mm|20|
 
-
-
+SPRINT 3
 
 ![image](https://user-images.githubusercontent.com/42735769/49508785-97846d80-f8a9-11e8-832c-2c18cc7534af.png)
 
-
-
+|sl.no.|Part name|Material with which the part is made up of|Description about part|Quantity required|
+|-------|-------|--------|--------|-----|
+|1.|cover |Acrylic sheet|length:200mm breadth :120mm|1|
+|2.|bot eyes|ultrasonic sensor|--|HC-SR04|1|
+|3.|connectivity|bluetooth module|HC-05|1|
+|4.|charge|battery|6v|1|
+|5.|light|led|2v|2|
 
 
 
