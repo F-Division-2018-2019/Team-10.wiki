@@ -1,10 +1,16 @@
 SPRINT 2
+
+### PLANNING PHASE
+### CIRCUIT DIAGRAM
+
+
 ![image](https://user-images.githubusercontent.com/42735769/49510202-82114280-f8ad-11e8-81f2-b9d412662301.png)
 
 
 
 
 
+### BILL OF MATERIALS
 
 |sl.no.|Part Name| Material with which the part is made up of | Description about parts | Quantity required|
 |------|------|-------|---------|--------|
@@ -15,3 +21,6 @@ SPRINT 2
 |5.|flying mechanism gears|Acrylic sheet|thickness:3mm|2|
 |6.|single channel relay|--|--|1|
 |7.|nuts and bolts|--|M1x10mm|20|
+
+### BUILDING PHASE
+
