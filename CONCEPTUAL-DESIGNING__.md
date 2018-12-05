@@ -228,6 +228,7 @@ SPRINT 3
 Statement of expenditure
 
 |sl.no.|item with description|Quantity|Price in Rs.|
+|------|-------|-------|--------|
 |1.|Ardiuno uno| 1|420|
 |2.|bluetooth module|1|240|
 |3.|ultrasonic sensor|1|100|
