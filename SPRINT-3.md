@@ -43,3 +43,4 @@ Statement of expenditure
 |11.|cable|1|70|
 |12.|decoration|--|250|
 |             total      |2600|
+# Video link of our course project:https://youtu.be/MHSSUPWS3Nc
